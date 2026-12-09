@@ -7,8 +7,8 @@
 //
 //  Each call has a limit of 3 seconds and completes with a `NewsletterError` when it fails:
 //  with the HTTP status when the server answered (400, 403, 404, 429, 503), without it for a
-//  timeout, a network error or an SDK that is not initialized. Completions run off the main
-//  thread: go to the main queue before you change the UI.
+//  timeout, a network error or an SDK that is not initialized. Completions always run on a
+//  background queue, never on the thread of the caller: go to the main queue before you change the UI.
 //
 
 import Foundation
@@ -17,7 +17,8 @@ public protocol NewsletterTracking: AnyObject {
     /// The newsletters that the site lists on its subscription page.
     ///
     /// Each one has a `state` only when Marfeel knows the reader: the SDK was initialized with
-    /// `enableCdp: true`, the reader did not refuse consent, and the first resolve ended.
+    /// `enableCdp: true`, the reader did not refuse consent, and a resolve ended (in this run or an
+    /// earlier one). The call does not wait for the master id.
     func getNewsletters(completion: @escaping (Result<[Newsletter], NewsletterError>) -> Void)
 
     /// The HTML of the latest sent edition of a listed newsletter. Fails with status 404 when
@@ -73,7 +74,7 @@ internal final class NewslettersTracker: NewsletterTracking {
 
     func getNewsletters(completion: @escaping (Result<[Newsletter], NewsletterError>) -> Void) {
         guard let siteId = host.newsletterAccountId else {
-            completion(.failure(.notInitialized))
+            api.fail(.notInitialized, completion)
             return
         }
         api.getNewsletters(siteId: siteId, masterId: host.newsletterMasterId, completion: completion)
@@ -81,7 +82,7 @@ internal final class NewslettersTracker: NewsletterTracking {
 
     func getSampleEdition(id: String, completion: @escaping (Result<String, NewsletterError>) -> Void) {
         guard let siteId = host.newsletterAccountId else {
-            completion(.failure(.notInitialized))
+            api.fail(.notInitialized, completion)
             return
         }
         api.getSampleEdition(siteId: siteId, id: id, completion: completion)
@@ -94,7 +95,7 @@ internal final class NewslettersTracker: NewsletterTracking {
         completion: @escaping (Result<[NewsletterSubscribeResult], NewsletterError>) -> Void
     ) {
         guard let siteId = host.newsletterAccountId else {
-            completion(.failure(.notInitialized))
+            api.fail(.notInitialized, completion)
             return
         }
         api.subscribe(

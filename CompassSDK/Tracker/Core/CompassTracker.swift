@@ -186,7 +186,8 @@ public class CompassTracker: Tracker {
     private let lifecyleNotifier: AppLifecycleNotifierUseCase
     /// The CDP facade this tracker drives. `CdpTracker.shared` in production (its host is
     /// `CompassTracker.shared`); tests inject one whose host is the tracker under test.
-    private var cdp: CdpTracker!
+    /// Optional, not implicitly unwrapped: outside tests it is nil, and every read must go through `cdpFacade`.
+    private var cdp: CdpTracker?
     
     private var accountId: Int? {
         get {

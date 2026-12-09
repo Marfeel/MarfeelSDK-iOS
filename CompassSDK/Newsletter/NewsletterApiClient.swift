@@ -9,7 +9,8 @@
 //  status, as the web SDK rejects. A call has 3 seconds for the request and its body. Optional
 //  fields are left out of the body, never sent as null. No cookies are sent. There is no check
 //  of the input: the server does it. The trailing slashes of the paths are part of the contract,
-//  so the URLs are built by string concatenation. Completions run off the main thread.
+//  so the URLs are built by string concatenation. Completions never run on the thread of the
+//  caller: they run on a background queue, also for a failure that needs no request.
 //
 
 import Foundation
@@ -18,15 +19,17 @@ import UIKit
 internal let NEWSLETTER_PATH = "/cdp/newsletter/"
 internal let NEWSLETTER_TIMEOUT: TimeInterval = 3
 
-internal class NewsletterApiClient {
+internal final class NewsletterApiClient {
     private let session: URLSession
-    private let baseUrl: URL?
+    private let baseUrl: () -> URL?
     private let timeout: TimeInterval
-    private let timeoutQueue = DispatchQueue(label: "com.marfeel.newsletter.timeout", qos: .utility)
+    private let queue = DispatchQueue(label: "com.marfeel.newsletter", qos: .utility)
 
+    /// The endpoint is read on each call: `CompassTracker.initialize(endpoint:)` can come after
+    /// the first use of `Newsletters.shared`.
     init(
         session: URLSession = .shared,
-        baseUrl: URL? = TrackingConfig.shared.endpoint,
+        baseUrl: @escaping () -> URL? = { TrackingConfig.shared.endpoint },
         timeout: TimeInterval = NEWSLETTER_TIMEOUT
     ) {
         self.session = session
@@ -35,7 +38,7 @@ internal class NewsletterApiClient {
     }
 
     private var baseString: String {
-        guard let string = baseUrl?.absoluteString else { return "" }
+        guard let string = baseUrl()?.absoluteString else { return "" }
         return (string.hasSuffix("/") ? String(string.dropLast()) : string) + NEWSLETTER_PATH
     }
 
@@ -53,7 +56,7 @@ internal class NewsletterApiClient {
         if let masterId = masterId { body["master_id"] = masterId }
 
         send(post(path: "newsletters/", body: body), read: { data in
-            Self.array(data, key: "newsletters")?.compactMap { ($0 as? [String: Any]).flatMap(Newsletter.parse) }
+            NewsletterApiClient.array(data, key: "newsletters")?.compactMap { ($0 as? [String: Any]).flatMap(Newsletter.parse) }
         }, completion: completion)
     }
 
@@ -68,7 +71,12 @@ internal class NewsletterApiClient {
             URLQueryItem(name: "newsletter_id", value: id)
         ]
 
-        send(components?.url.map { URLRequest(url: $0) }, read: { String(data: $0, encoding: .utf8) }, completion: completion)
+        // URLComponents leaves "+" as it is, and a server reads it as a space. The web and Android send %2B.
+        let query = components?.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+        components?.percentEncodedQuery = query
+
+        // Never fails: a byte that is not UTF-8 becomes U+FFFD, as in the web and Android SDKs.
+        send(components?.url.map { URLRequest(url: $0) }, read: { String(decoding: $0, as: UTF8.self) }, completion: completion)
     }
 
     func subscribe(
@@ -94,7 +102,7 @@ internal class NewsletterApiClient {
         if let timezone = timezone { body["timezone"] = timezone }
 
         send(post(path: "subscribe/", body: body), read: { data in
-            Self.array(data, key: "results")?.compactMap { ($0 as? [String: Any]).flatMap(NewsletterSubscribeResult.parse) }
+            NewsletterApiClient.array(data, key: "results")?.compactMap { ($0 as? [String: Any]).flatMap(NewsletterSubscribeResult.parse) }
         }, completion: completion)
     }
 
@@ -122,7 +130,7 @@ internal class NewsletterApiClient {
         completion: @escaping (Result<T, NewsletterError>) -> Void
     ) {
         guard var request = request else {
-            completion(.failure(NewsletterError(status: nil, message: "invalid request")))
+            fail(NewsletterError(status: nil, message: "invalid request"), completion)
             return
         }
         request.timeoutInterval = timeout
@@ -132,7 +140,8 @@ internal class NewsletterApiClient {
         let once = NewsletterOnce(completion)
         let task = session.dataTask(with: request) { data, response, error in
             if let error = error {
-                let timedOut = (error as NSError).code == NSURLErrorTimedOut
+                let nsError = error as NSError
+                let timedOut = nsError.domain == NSURLErrorDomain && nsError.code == NSURLErrorTimedOut
                 once.finish(.failure(timedOut ? .timeout : NewsletterError(status: nil, message: error.localizedDescription)))
                 return
             }
@@ -141,7 +150,7 @@ internal class NewsletterApiClient {
                 return
             }
             guard (200..<300).contains(http.statusCode) else {
-                let message = Self.errorMessage(data) ?? "HTTP \(http.statusCode)"
+                let message = NewsletterApiClient.errorMessage(data) ?? "HTTP \(http.statusCode)"
                 once.finish(.failure(NewsletterError(status: http.statusCode, message: message)))
                 return
             }
@@ -153,9 +162,14 @@ internal class NewsletterApiClient {
         }
         task.resume()
 
-        timeoutQueue.asyncAfter(deadline: .now() + timeout) {
+        queue.asyncAfter(deadline: .now() + timeout) {
             if once.finish(.failure(.timeout)) { task.cancel() }
         }
+    }
+
+    /// Delivers a failure that needs no request, off the thread of the caller as every other result.
+    func fail<T>(_ error: NewsletterError, _ completion: @escaping (Result<T, NewsletterError>) -> Void) {
+        queue.async { completion(.failure(error)) }
     }
 
     /// The `error` field of a `{"error": "..."}` body, or nil.

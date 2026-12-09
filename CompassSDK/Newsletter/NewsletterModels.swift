@@ -23,8 +23,34 @@ public struct Newsletter {
     public let brand: String?
     public let category: String?
     /// `NewsletterState.subscribed` or `NewsletterState.notSubscribed`. Nil when Marfeel does not know
-    /// the reader yet: the CDP is off, the reader refused consent, or the first resolve did not end.
+    /// the reader yet: the CDP is off, the reader refused consent, or no resolve ended.
     public let state: String?
+
+    public init(
+        id: String,
+        name: String,
+        slug: String? = nil,
+        description: String? = nil,
+        image: String? = nil,
+        tags: [String] = [],
+        schedule: [String: Any]? = nil,
+        timezone: String? = nil,
+        brand: String? = nil,
+        category: String? = nil,
+        state: String? = nil
+    ) {
+        self.id = id
+        self.name = name
+        self.slug = slug
+        self.description = description
+        self.image = image
+        self.tags = tags
+        self.schedule = schedule
+        self.timezone = timezone
+        self.brand = brand
+        self.category = category
+        self.state = state
+    }
 
     internal static func parse(json: [String: Any]) -> Newsletter? {
         guard let id = json["id"] as? String else { return nil }
@@ -68,6 +94,11 @@ public struct NewsletterSubscribeResult {
     public let id: String
     public let status: String
 
+    public init(id: String, status: String) {
+        self.id = id
+        self.status = status
+    }
+
     internal static func parse(json: [String: Any]) -> NewsletterSubscribeResult? {
         guard let id = json["id"] as? String else { return nil }
 
@@ -84,10 +115,16 @@ public enum NewsletterSubscribeStatus {
 ///
 /// `status` is the HTTP status of the answer (400, 403, 404, 429, 503, ...). It is nil when there was
 /// no answer: the 3 second timeout (message `timeout`), a network error, or an SDK that is not
-/// initialized. `message` is the error text of the server, or `HTTP <status>` when the server gave none.
+/// initialized. `message` is the error text of the server, or `HTTP <status>` when the server gave none,
+/// or `invalid response` for an answer that cannot be read.
 public struct NewsletterError: Error, LocalizedError {
     public let status: Int?
     public let message: String
+
+    public init(status: Int?, message: String) {
+        self.status = status
+        self.message = message
+    }
 
     public var errorDescription: String? { message }
 
