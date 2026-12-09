@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "MarfeelSDK-iOS"
-  spec.version      = "2.19.2"
+  spec.version      = "2.20.0"
   spec.summary      = "iOS version of MarfeelSDK."
 
 

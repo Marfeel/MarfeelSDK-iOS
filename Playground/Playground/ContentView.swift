@@ -28,6 +28,11 @@ struct ContentView: View {
                     Image(systemName: "person.badge.key")
                     Text("CDP")
                 }
+            NewsletterView()
+                .tabItem {
+                    Image(systemName: "envelope")
+                    Text("Newsletters")
+                }
         }
     }
 }
