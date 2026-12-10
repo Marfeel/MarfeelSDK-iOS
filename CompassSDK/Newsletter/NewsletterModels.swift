@@ -22,6 +22,9 @@ public struct Newsletter {
     public let timezone: String?
     public let brand: String?
     public let category: String?
+    /// Display data only: Marfeel does not restrict who subscribes, so the app (or the server of
+    /// the publisher) decides whom its form lets subscribe. False when the server does not send it.
+    public let subscribersOnly: Bool
     /// `NewsletterState.subscribed` or `NewsletterState.notSubscribed`. Nil when Marfeel does not know
     /// the reader yet: the CDP is off, the reader refused consent, or no resolve ended.
     public let state: String?
@@ -37,6 +40,7 @@ public struct Newsletter {
         timezone: String? = nil,
         brand: String? = nil,
         category: String? = nil,
+        subscribersOnly: Bool = false,
         state: String? = nil
     ) {
         self.id = id
@@ -49,6 +53,7 @@ public struct Newsletter {
         self.timezone = timezone
         self.brand = brand
         self.category = category
+        self.subscribersOnly = subscribersOnly
         self.state = state
     }
 
@@ -66,6 +71,7 @@ public struct Newsletter {
             timezone: json["timezone"] as? String,
             brand: json["brand"] as? String,
             category: json["category"] as? String,
+            subscribersOnly: json["subscribersOnly"] as? Bool ?? false,
             state: json["state"] as? String
         )
     }

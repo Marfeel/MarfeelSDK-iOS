@@ -48,7 +48,7 @@ struct NewsletterView: View {
                 listed = list
                 return list.isEmpty
                     ? "No newsletters listed"
-                    : list.map { "\($0.name) (\($0.id)): \($0.state ?? "no state")" }.joined(separator: "\n")
+                    : list.map { "\($0.name) (\($0.id)): \($0.state ?? "no state")\($0.subscribersOnly ? " [subscribers only]" : "")" }.joined(separator: "\n")
             }
         }
     }
