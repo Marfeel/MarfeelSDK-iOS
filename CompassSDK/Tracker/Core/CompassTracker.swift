@@ -186,7 +186,8 @@ public class CompassTracker: Tracker {
     private let lifecyleNotifier: AppLifecycleNotifierUseCase
     /// The CDP facade this tracker drives. `CdpTracker.shared` in production (its host is
     /// `CompassTracker.shared`); tests inject one whose host is the tracker under test.
-    private var cdp: CdpTracker!
+    /// Optional, not implicitly unwrapped: outside tests it is nil, and every read must go through `cdpFacade`.
+    private var cdp: CdpTracker?
     
     private var accountId: Int? {
         get {
@@ -251,15 +252,15 @@ public class CompassTracker: Tracker {
             cdpEnabled: { [weak self] in self?.config.cdpEnabled ?? false },
             readOwnedSegments: { [weak self] in self?.storage.userSegments ?? [] },
             readOwnedVars: { [weak self] in self?.storage.userVars ?? [:] },
-            listServerSegments: { [weak self] in self?.cdp.listServerSegments() ?? [] },
+            listServerSegments: { [weak self] in self?.cdpFacade.listServerSegments() ?? [] },
             getServerSegments: { [weak self] completion in
                 guard let self = self else { completion([]); return }
-                self.cdp.getServerSegments(completion: completion)
+                self.cdpFacade.getServerSegments(completion: completion)
             },
-            listServerProperties: { [weak self] in self?.cdp.listServerProperties() ?? [:] },
+            listServerProperties: { [weak self] in self?.cdpFacade.listServerProperties() ?? [:] },
             getServerProperties: { [weak self] completion in
                 guard let self = self else { completion([:]); return }
-                self.cdp.getServerProperties(completion: completion)
+                self.cdpFacade.getServerProperties(completion: completion)
             },
             trimmer: SegmentTrimmer(
                 readOwnedUserVars: { [weak self] in self?.storage.userVars ?? [:] },
@@ -271,7 +272,7 @@ public class CompassTracker: Tracker {
             rotateLocalUser: { [weak self] in self?.rotateLocalUser() },
             clearRemoteState: { [weak self] completion in
                 guard let self = self, self.config.cdpEnabled else { completion(); return }
-                self.cdp.resetRemoteIdentity { _ in completion() }
+                self.cdpFacade.resetRemoteIdentity { _ in completion() }
             }
         )
 
@@ -756,6 +757,16 @@ extension CompassTracker: CdpHost {
     func cdpClearCachedIdentity() { storage.clearCdpCachedIdentity() }
     var cdpLegacySegments: [String] { storage.userSegments }
     func cdpWriteLegacySegments(_ segments: [String]) { storage.addUserSegments(segments) }
+}
+
+// MARK: - NewsletterHost
+extension CompassTracker: NewsletterHost {
+    var newsletterAccountId: Int? { accountId }
+    // The same gate as the CDP beacon fields: an id stored by an earlier run stays on the device when the CDP is off.
+    var newsletterMasterId: String? {
+        config.cdpEnabled && storage.hasConsent != false ? storage.readCdpMasterId() : nil
+    }
+    var newsletterPageUrl: String? { trackInfo.pageUrl }
 }
 
 private extension CompassTracker {

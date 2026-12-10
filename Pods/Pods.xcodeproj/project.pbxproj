@@ -7,361 +7,367 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		003268AB5A5E3F4E351494C533490B40 /* ContentResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CC4346156ACF39A47DA5A63E707C0C /* ContentResolver.swift */; };
-		0161BC39058872BD107B8393CEBA92BE /* Experiences.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC8F954E01BD229631E399B96AEFDE69 /* Experiences.swift */; };
 		01FF2C0B92D63223D3E953A65290DB78 /* ProgressViewWithLinearStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E575B687ABBEA99D544A8E068A7AE6BE /* ProgressViewWithLinearStyle.swift */; };
-		03D4A2CEB677A332A4C23888B9AEE71C /* TikOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98CE69581507E63F30760AD487769B99 /* TikOperation.swift */; };
+		02541D4FDFE5C88867B080156522FF90 /* PListStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA75ED025FD77042B26FAC9B6BAC0FA /* PListStorage.swift */; };
+		03B34DDF33B9B32EECC18881A05D764F /* CdpDates.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96566730FE8F6D2D856AC111B0E1F59 /* CdpDates.swift */; };
+		043D444B231422B38CC38C7BFEC1311E /* CdpMetersStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BAAA6B750FE3E5A56BE0BFBD3348CAE /* CdpMetersStore.swift */; };
 		04637D6270513EA171A2EED13C88C6F5 /* Toggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713DFE1709293CC29DC15CE04C04407E /* Toggle.swift */; };
 		06B5990D0361566809D5C2B54E80553C /* FullScreenCover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69BCF4361F0F4D9654A9FAE96F0E9979 /* FullScreenCover.swift */; };
-		06F9CAEA7F6168E14014F61780053967 /* CdpMirrorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2A6D23C1C2601CF549BD0FE605334FA /* CdpMirrorStore.swift */; };
-		06FD4CF7D32278DEAEA55CEBE656F048 /* SendTik.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9241713F8DBDE44735AD752F516224E /* SendTik.swift */; };
+		07358640D6EF535075C86ADB94819446 /* NewsletterModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 684095A00021A7F67EB0AC8F0CA3A12F /* NewsletterModels.swift */; };
 		07FBD8E832C79B2A584E0BC9E04849D2 /* VideoPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C73B0F5F6D7BAB50267F14A52E6A902 /* VideoPlayer.swift */; };
+		0834272A89B082A037E965057DBDDDBE /* Codable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F2841786D53F4E4CDA6F371AFBB5ED /* Codable.swift */; };
 		0A5976E8D1BBAE89E713FC5B939D3150 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		0A5BA0219EC38C4D008EBD90B344CA56 /* PlaybackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27EA273A8437E66636871BF942FC7D4 /* PlaybackInfo.swift */; };
 		0AD14B8CF9AFFF525432E0CB8BC5CEF2 /* ToggleWithButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830F3BE67EA43D99701334BA9467E07A /* ToggleWithButtonStyle.swift */; };
-		0C4E35B695ADC223501FB0A1C0E53BBF /* MeterState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 125B736D446433274D6C75D1E2F7BEF1 /* MeterState.swift */; };
 		0C8AD58E377D9EBD48FECE9DAF233760 /* Table.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A5B037CECC6EB83265B0D39A2270F18 /* Table.swift */; };
+		0CC4C7ACB09A452EABC52806671A3FCA /* MultimediaItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80FB91A9A504171D5CEC40E6845CF3F7 /* MultimediaItem.swift */; };
 		0D199F5BA0A621368A55B512DFEF924A /* Pods-CompassSDK-CompassSDKTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B2384C9AB675AC48FA42DABC995EA22A /* Pods-CompassSDK-CompassSDKTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0D9375F2B23746A3C732C3F0CA957D42 /* ExperienceFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABE31E9AEF6A33DD007704DF19AC9096 /* ExperienceFilter.swift */; };
 		10086EB63B2C71CA4F1CB15629958B71 /* NavigationViewWithStackStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BB36DAB2B13E62F851FC2BFD8157B75 /* NavigationViewWithStackStyle.swift */; };
-		120781954773C42350467F576BEE740C /* TrackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C07F9D5A33592352E1360F5FCC18846 /* TrackInfo.swift */; };
 		14DCE9AF56F11EAB86FFA7AFB47916C1 /* ListWithBorderedStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE6D5A308615281218761CDAC9DCBF6 /* ListWithBorderedStyle.swift */; };
+		16FE7FE3EE8375C012638B1BCF4A4C4A /* ExperimentEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7481F0598BE5AF525F71EDEA16CB6FD /* ExperimentEvaluator.swift */; };
+		199E04963F433BA1374C8904E1617B92 /* WholeModuleAugmenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9322774A063ED59B62649B9A4FD3082D /* WholeModuleAugmenter.swift */; };
 		19BF4999DC441D3D8A64E09494B35BCA /* ToggleWithCheckboxStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F663BB04B60BCDDE6F7282FA5C40F259 /* ToggleWithCheckboxStyle.swift */; };
-		1BC52D7E8102F9A0034C3D64A6CA41B6 /* CdpConsentMemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31B43E0F7AE05E42AF5EAE05C1DBA43D /* CdpConsentMemoryStore.swift */; };
 		1D1C83C087E57F27ACF3308094B54AE3 /* Sheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CA0351572BE29991CEDA9CA21C4EAA1 /* Sheet.swift */; };
-		1D3CECCB3EBD01890D5175308D1C9FA1 /* Codable.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7956A9EBB0E3D796524D98E709A9161 /* Codable.swift */; };
 		1E0F829B5157ADC0B6C4766B8B3E1CE2 /* TabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98007A127CA65D47DC9B6F4F851BC0CF /* TabView.swift */; };
 		1E2C07D5202DAC9099F4C456C9F050B4 /* FormWithGroupedStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B3DFC03689B051CFD590084B3B8D0B /* FormWithGroupedStyle.swift */; };
-		1E4272C37FB59A42B0F29E907DB73634 /* CdpServerPropertiesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E6070952B8C18ED4ED547A936DD6D44 /* CdpServerPropertiesStore.swift */; };
+		209C87062DD0949BAF2F2EC5C99D11B8 /* CdpManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6BB313ADF996B5CE17C2EFF83FAC534 /* CdpManager.swift */; };
 		210D5E62E1D56A3796E9D162A3DAC3EC /* Pods-Playground-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C69DA08B15285F9048CAD91D2A024037 /* Pods-Playground-dummy.m */; };
+		241BB6AE52D23344154F817AB2952D15 /* ExperiencesApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAB42FBA12B6BBA15492493ED5D75B8 /* ExperiencesApiClient.swift */; };
 		24AE668202F8C34FE308BEB37D605715 /* IntrospectableViewType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0D9FBF2FCFBDEEFA7BEE46A014B785 /* IntrospectableViewType.swift */; };
-		24AF8ED89DF725A4700B11D656BF8A73 /* CdpIdentityTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90449AFCDEFEB2D9F2C06E942C2B8BCA /* CdpIdentityTypes.swift */; };
-		250DC7B31BBE02DB46E9751566B28AAE /* GetRFV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D3FC4F1F55681E38336079CFCDF752 /* GetRFV.swift */; };
-		2758D680F3C7A01BD542286AC5D9307D /* PListStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51CA56A7307A218E100A6714F0DE925 /* PListStorage.swift */; };
-		27E1F3CBF3AFA7B0B0FAE7653E1653C9 /* MarfeelSDK-iOS-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = ECF7EE73693B52F2E094760D3EFD482D /* MarfeelSDK-iOS-dummy.m */; };
+		27F862813AE16DBDB7A78F3D81DD9E75 /* GetRFV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E4DC113AABDCAC9EA374D0C73D931BB /* GetRFV.swift */; };
+		2C78390FB82E21DEFC7DC0E8DDDA5B58 /* SendTik.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD721E473C01156B676800029F4CEA4D /* SendTik.swift */; };
 		2C9C06BB5980A3C795DFBDA7DC6B36F2 /* Popover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849D9EDE62D5E76E512A00BD20792202 /* Popover.swift */; };
-		2DD997A66543658C67519333C549CC35 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy in Resources */ = {isa = PBXBuildFile; fileRef = 0F2CB8D6D6B85F74D46232C4EA5314C6 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy */; };
 		2FC7361F5433197C0B87FDC9CAF1B027 /* PickerWithWheelStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5921AD2CE1AD02CD6845B472ADB089D /* PickerWithWheelStyle.swift */; };
-		30B09923EA53AFF23F9A0046E6DDED8D /* ExperienceFilterOperator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 694D42380F913C25065BD94DAFA4E0EB /* ExperienceFilterOperator.swift */; };
-		3165F0591C9BFFFD37603FFCDE0F66E8 /* RecirculationApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110116892118767562FFE9789C60CD69 /* RecirculationApiClient.swift */; };
 		328436C835D83C190046B58E3F73F8C8 /* SecureField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F090FFBD9BFB8484FDDCCE23C3F223C /* SecureField.swift */; };
+		33D4E7A3688158D12D5E1DB1332714DD /* ExperienceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C5D12E96673D92B574B73F3A9CD604 /* ExperienceType.swift */; };
+		36CC4F8D673CD09F100E643322ACD202 /* ReadEditorialsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1ACA01BC924CAAB1ABF2B368D002F4B /* ReadEditorialsManager.swift */; };
 		39A91A40FBDA626C16BA579597CB4BAE /* RuntimeWarnings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5830A98C4D6F9634185DE7E9B678116C /* RuntimeWarnings.swift */; };
+		39AEF35AC872DFB95F7380B3021D9F9E /* UserResetter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80EB926F5A04CA2B1288CDEB7BA04163 /* UserResetter.swift */; };
 		39BFF54FB01DFD4B01AD90CDF3361408 /* ListWithInsetGroupedStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A8E54301ECB33B62C7E48030A5777B /* ListWithInsetGroupedStyle.swift */; };
 		3C5E49BBC71BEA5351C2E01E1C134153 /* PlatformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CDC6867B8C121B5F4A8C94EE1C8FAE /* PlatformView.swift */; };
 		3DD2F1A618A18C07AD283C7B39728E66 /* ToggleWithSwitchStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E392D2C5B8EC0B3DDF0D8967122437A /* ToggleWithSwitchStyle.swift */; };
 		3DDB5665F404955AFB3D46D3E6850EED /* SwiftUIIntrospect-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A83A415483713848F734A74FCA8A2994 /* SwiftUIIntrospect-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		3E5C96B489A8AB21F91E9E0E97B2BA64 /* Pods-CompassSDK-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C6EDFEEA9FC9B22FD45AB21C95453126 /* Pods-CompassSDK-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3E742BC4E6BB4A01B727049DE6C0012B /* CdpConsentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198EAFD6C23E196B31CCC2C9BCBE6E79 /* CdpConsentModels.swift */; };
 		3F61F50C1DA4ABD1916D76B94D641993 /* TextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B25651B744A91C05E66DB8D9DD8F7ECF /* TextEditor.swift */; };
-		417FCA80CE9F1A0E3515B52D69A703FC /* UserResetter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8173840700338C2E18E1582B136A2BD3 /* UserResetter.swift */; };
-		4258C876849290F3E4BD0AC9FE4E22EF /* Bundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF580412B59D0F0A515F10FFD0F7CE2 /* Bundle.swift */; };
+		42CE0BC0CD5513307F24BB974D159816 /* SDKVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = BABF5BDDBFFB00DB363B192C96298123 /* SDKVersion.swift */; };
 		43C604E957CA306F9539B15E599F37FD /* NavigationViewWithColumnsStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93EF4BB545D86754EE4E045455A35696 /* NavigationViewWithColumnsStyle.swift */; };
-		49AF6FA1CB4B63FC52E8C4553ADAAC83 /* TrackingConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E65BACF748B99AF971500D32326069D /* TrackingConfig.swift */; };
-		4BA5094BC9B91D57196844ACEF977E9F /* ExperimentEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E318A71AB65EDCB1F7B676CFFF9478E2 /* ExperimentEvaluator.swift */; };
-		4C49D00F2112FC6632ECFD2B4E49DE3E /* Type.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06E2F3D84688F5138A11565DF090892 /* Type.swift */; };
-		4EAB3410E7D51015A22AC2B6D01E1FF7 /* Recirculation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22187DECBA31B03A61CD775C65C7923 /* Recirculation.swift */; };
-		4F97779579DD4B4BEC76F7F9F90FF743 /* CdpSegmentsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A01EAF300E0EFA2AC645AEA9848B84 /* CdpSegmentsStore.swift */; };
-		522400BEDCDE842D594AAF551C1283F7 /* RecirculationModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FFA20BFA43DBE5E6BDCF4C991486115 /* RecirculationModule.swift */; };
+		446871EFCAAFE18CDAC6E5405DD805B3 /* Recirculation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 275B78B793DB5BEB3D0F096F0902FDC3 /* Recirculation.swift */; };
+		447362FC87DEE12D2D0A4430AF45F636 /* ContentResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E3B45B063C96171EC8142289CDF2254 /* ContentResolver.swift */; };
+		454DB3CB01441345E838B757A7CB3EED /* CdpConsentMemoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D4C1628438AC2EC9A450752C9CDC30 /* CdpConsentMemoryStore.swift */; };
+		45A56E7D104310BDF6150068594FF0B6 /* MarfeelSDK-iOS-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E8A700586C036C332E0BBEF43194ED15 /* MarfeelSDK-iOS-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		48CD51F0AA7317AC1598D3777C2C14A1 /* TikOperationFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 977EB8A3A8E22ADE591E1E4FE5B20239 /* TikOperationFactory.swift */; };
+		4936697E89FA9FD318FFD838003996C4 /* CdpApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC3F598CDAD1D8AAF47E7BAE394A1188 /* CdpApiClient.swift */; };
+		4ABB17007048D0018A5A37312D2E68A8 /* Experiences.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE85581F18BD86F788CEB159AD6A28AA /* Experiences.swift */; };
+		4D07A2D6FDAFB705F345178CEEE50560 /* ExperienceFilterOperator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D02614749628C8BC047D2B5011D286C /* ExperienceFilterOperator.swift */; };
+		4D1A2F9DC2B6A0FB05502EA60E5BD8E3 /* NetworkInfoProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C98882A6E8FC75936D548F1FEE6456 /* NetworkInfoProvider.swift */; };
+		4F592EC6DA90AFFD2A85127C5EDE2812 /* CompassTrackerMultimedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0D7F75F6D6DB6F6B1E41F2A20C4761 /* CompassTrackerMultimedia.swift */; };
+		514A0A3C04292E5EB5945E99ACDF69C8 /* NewsletterApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB9C1F30A8AFEDB319C8B00562AB852 /* NewsletterApiClient.swift */; };
+		56E53534575BE63C3D15F89AFE493707 /* CdpServerSegmentsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C049A368A98A927F179EF4282AC62C /* CdpServerSegmentsStore.swift */; };
 		57C3EAE25F60A558ECB46654D0D72A82 /* PickerWithSegmentedStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DE73D08C3912280DB0DA0205A70B1E7 /* PickerWithSegmentedStyle.swift */; };
-		59379A878C052AFA798F59E1C2CAE047 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		587332D19B562EE5F54AD93BDB35584E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		597A1B4C3B32677A9A2C6125AE0CAEBA /* DatePickerWithStepperFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C65520F875FE4CAAD37DF1ECA4F6440 /* DatePickerWithStepperFieldStyle.swift */; };
+		59D19AC7E2817EA6084E63CFE8A311EC /* UserDataMerger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93012B45552215D719AA90B5A43A1455 /* UserDataMerger.swift */; };
 		5CBA6DFEB92E2B94AA8C7F92015A2372 /* ListWithGroupedStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F9D2C2CDEC6F8C318BBA0FB52EFAD1D /* ListWithGroupedStyle.swift */; };
+		5CF340CEB16BC3D38998D31BBAF9087F /* Type.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA3B9F4F9A85DF5A03E69F49EA70A42E /* Type.swift */; };
 		5D70E3B481BF684810DB2814CC4B8309 /* ListWithInsetStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D59229D96D29A627CAF5AD616905E0E7 /* ListWithInsetStyle.swift */; };
-		65666EF61825629BA629D1FFC758A355 /* CdpApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88CCC6B73DC2429531CCC84F35516707 /* CdpApiClient.swift */; };
-		656836E3444155F63E4F79B8F09CDE7A /* NetworkInfoProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E8D1D27276FCFB34217829FBCCB57F /* NetworkInfoProvider.swift */; };
-		66388768EE6C6EA47A864E37DA559668 /* ExperiencesResponseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCFFA71237A58BBC83F65932AE58C42C /* ExperiencesResponseParser.swift */; };
-		69CE9CDB4D8B34CE0291BD8425E213B2 /* MultimediaMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E86892B1B7C9AAD6606F48C372DA2E /* MultimediaMetadata.swift */; };
 		6B5E99AE6B34ABBA3D807C8586035BCC /* Slider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BCB3D4D42DB328FB86B37D0E743634C /* Slider.swift */; };
-		7324E2889C676969F6835BC97BFCC0BD /* ExperienceSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC527F634FE5696D80317ABD30F3B85 /* ExperienceSelector.swift */; };
+		6E0E83A91847C93702437DC4A7148F9D /* CdpConsentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBC30731C93B3CE919446AC373FB75B8 /* CdpConsentModels.swift */; };
+		7185030417EAA60B96ACE4ADA051E09A /* AppLifecycleNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF6189F1E224A42E6161D4402E5A806 /* AppLifecycleNotifier.swift */; };
 		73F5F75FA45405B3667557C26F604A91 /* Weak.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9F57FD3CA787D6C2E0C6D08FD7AF5CB /* Weak.swift */; };
+		7577E74D1A8120CA4C13795301C5C681 /* ApiRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9737DC2B5775FCF4A9B1CFCBBB90C5E /* ApiRouter.swift */; };
+		75BD182235C211941B7EFF982191796C /* MarfeelSDK-iOS-marfeelsdk_apple_privacy in Resources */ = {isa = PBXBuildFile; fileRef = 0F2CB8D6D6B85F74D46232C4EA5314C6 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy */; };
 		76305B0EE08DB840E490CDE779B86FEC /* SignInWithAppleButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5309519D1ECE75303D2A94FBDD2DA4DA /* SignInWithAppleButton.swift */; };
-		79777540F57FF863FF9080E026DE25A1 /* URLRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA79DFF939DE521FC3BB596D2F69807 /* URLRequest.swift */; };
+		77520A93A132503BFAFFF305353A97DD /* MultimediaTrackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58272F004FF031F27CCB0CEE0ED17B18 /* MultimediaTrackInfo.swift */; };
 		7E7B8196F8A613E1E2BADA249C9EB7EF /* DatePickerWithGraphicalStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6741F982A6B2DE02B97E2F903CF33B8 /* DatePickerWithGraphicalStyle.swift */; };
-		7E7EBAC768374E6A865DF9F13CD6C313 /* MultimediaItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26886681BEF2D70F25C2C8E30D253FB9 /* MultimediaItem.swift */; };
 		7FBD699A4234F84F7C5B0BEAB7E1E2D9 /* SearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369F5C523C086E6C752FDE9D45CF397E /* SearchField.swift */; };
 		807D753B5266F2120C13D5FA2BA3645B /* NavigationStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE27BEC658B68BF303D22951FF6B1FC /* NavigationStack.swift */; };
 		82D9D31975B91B9AD677A9BAB94260BB /* ListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7318799C58745A5633491E8023E69C7C /* ListCell.swift */; };
-		86A66015D893DAF070911034DE6274F6 /* CdpModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C849EFFA84D066A506A8B1B2D562D9 /* CdpModels.swift */; };
-		898A510D201401EA503E5386EE11AA0A /* ExperimentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AB2B39FDA8D4B070002D6C6FEAD0D1E /* ExperimentManager.swift */; };
-		8B1208C2A3F765B7C2A12FDE1AAC4A41 /* Date.swift in Sources */ = {isa = PBXBuildFile; fileRef = 054F0987D581E8EA600E557C5B501890 /* Date.swift */; };
-		8D676905A2DD14096434F362C06E83B2 /* CdpHash.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28BE11FF01C1D6CF90ACF26B57798D1D /* CdpHash.swift */; };
-		8E6C64C730B46130F541E84C9AEDE251 /* ExperienceFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F15645015EA79079C66643ABFBB00EC /* ExperienceFilter.swift */; };
-		91D0FD883E4930FCA185E3B4D8DF9B43 /* CompassStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAF7E27C2ACB6CC54BCD504396F66F8 /* CompassStorage.swift */; };
-		9541F9CDBC2030E16E78CABC5CC31960 /* WholeModuleAugmenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78F8C4C8D51B323210C6FF1D01DB2B3 /* WholeModuleAugmenter.swift */; };
+		8648801E174C0EBAE672C9F4CF78E1B9 /* CompassStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 963F159B61952ED30132FDC1FB550066 /* CompassStorage.swift */; };
+		869399CEC70EBF510D9E1BBA9B22AFDE /* Cdp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90659E024A76FC3EAC048B1661D5C514 /* Cdp.swift */; };
+		86BD0BD543782D454D137D9ADCDD1FD7 /* IngestTrackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5D141691D032BC315FD187824D1176D /* IngestTrackInfo.swift */; };
+		87E368DF8CD8F641C4F8C3D859FD6BC3 /* CdpHash.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7DE0DD28974AC8C8BC7A450A728442A /* CdpHash.swift */; };
+		94C3272BFC3C9E7BE3F91868098DE446 /* ExperimentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D3A77D1E7CB55EF4A83325F6D602396 /* ExperimentManager.swift */; };
 		9542655EB7DE32DC086FAEEEF075CC1E /* TabViewWithPageStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF9602F44DBCCEA796BD45F0679A6663 /* TabViewWithPageStyle.swift */; };
+		9784AB867409E80ED245F5C1DFDEB34A /* ExperienceFamily.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A87ED0F49F26E3723CD555996F72C6 /* ExperienceFamily.swift */; };
+		981A4264610BF0A5DB2B651B3714FFE0 /* CdpMirrorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 470F1F86B410C5022C263E61B975087A /* CdpMirrorStore.swift */; };
 		9A0A1F10B22C7A8230663D76DA4C63CA /* SwiftUIIntrospect-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2337BCE5EA0AFD03F8361BB8CA716188 /* SwiftUIIntrospect-dummy.m */; };
 		9B1E197A7CC7D6CBC712EE33BAFC0BDC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		9C2523903D45125F34B1DFBE8B5E4474 /* ApiRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786E742C812B37FE56CC926EF3242AF8 /* ApiRouter.swift */; };
-		9C9AA9F6BDC221FE0D5717D12ADD60E6 /* AppLifecycleNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD455F0B687FC48B491C9FB26064D51D /* AppLifecycleNotifier.swift */; };
 		9D807B82AF795B729237521F6F6C22CC /* Stepper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A4944A2C382A59CB8266072BB8AFE0 /* Stepper.swift */; };
 		9FC8B6BE66D8C22B1551829C7373979F /* PageControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93A03ADC0221913E41083F49A202DB6 /* PageControl.swift */; };
-		A02D031DA1DD932C4F3830937A60D5F0 /* CompassSDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 3F7B41E79501D3179DC5EB96958FE4E3 /* CompassSDK.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A0B224458ECA004CAF8B7C93CC5FBB1A /* ScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D75BBD54A0B43A4C194D8FC762618E4A /* ScrollView.swift */; };
-		A4DC82CAC1BCF74028129BAD2F0EA5A0 /* Cdp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D352ABCD643EDFF93DFF53DBA0EE9DC /* Cdp.swift */; };
+		A3D1AECE75ECF90496430DCB3C31D63D /* CdpConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 158E9E520E35BB237AFC51CF210340F3 /* CdpConstants.swift */; };
 		A5151E41348A7C8A8BC83FEB5EBD7109 /* TextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDDC2601E7E34BDF452C59F4358E1F2A /* TextField.swift */; };
 		A5CE327D7A9EA282E9498C2FB7763217 /* NavigationSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D6D7BE7BA3217360E114C963429247 /* NavigationSplitView.swift */; };
-		A8C35FD164C595D095D0232AD1FFA72A /* RecirculationLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08660F11D3510F73D37218F11D321020 /* RecirculationLink.swift */; };
+		A933D30782A35E6DC19B2770ECCCE48A /* MarfeelSDK-iOS-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 37FC1923752F90094C39299096EB0F23 /* MarfeelSDK-iOS-dummy.m */; };
 		A971A5D439F89BF3C77F3DBAE6D2D7D5 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1722BE69C072E95D5D1AE2BCA309F2 /* ViewController.swift */; };
-		AA35F3B44016C45BD3F3E425B09025DF /* CdpConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3223AFDFDC6FE0F60CCBB39BF2646C52 /* CdpConstants.swift */; };
-		ADB7C77E6546AF78CBA2A5CF91B02B98 /* CdpMetersStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FC8CD9DDC3E6A448E6E4F035AC94B19 /* CdpMetersStore.swift */; };
-		B173D4EAC0E97CA6DB2166EB53D43F04 /* CdpManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C6B7D2EDF77126AA0B92ED7D1A5BEB9 /* CdpManager.swift */; };
+		A9E8DE7C8898CF23D0005760435E7D00 /* CdpServerPropertiesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72AC9552CF3C6E6C5631B7AE1DF3A8CE /* CdpServerPropertiesStore.swift */; };
+		AB0D2DA3670409D83FD5A287E49842E0 /* SegmentOwnership.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A94D81BB437559D03642409F0C1775 /* SegmentOwnership.swift */; };
+		AEB1AB527C03EDA23D5553194C5D98EB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A26AE642C97336A102CB537F8F62BF5A /* PrivacyInfo.xcprivacy */; };
+		AECA3D364BAA13B2290909BF273E3FF7 /* Newsletters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A330FB3CF01703DBFD1BE77B6186964 /* Newsletters.swift */; };
+		AF9BAC2F05B08BF390CBA0A1F5D5C1A6 /* Bundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A8C8624BE3DB8FD7259BF848CEEAB11 /* Bundle.swift */; };
+		B1798F2E7E7538EE89E8A12710C04F51 /* CompassTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78DB8C83F99C281576141A6A460BB082 /* CompassTracker.swift */; };
 		B2A9F548A16D345E12AD427C2923C0A5 /* Form.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD57A25DB4906E183D179457BFE23DF9 /* Form.swift */; };
-		B445EEC37AAA2028C009367B2AB5FABD /* IngestTrackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D6A1D1E581DD1287082F0E3CD0D8CA /* IngestTrackInfo.swift */; };
+		B3024B41F2C7515063ECC69E3796A2FB /* ExperienceContentType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60BF9DF3B6B6B70D5C5CE2FDDCE74D7B /* ExperienceContentType.swift */; };
+		B4961E293D96202BE8DB93114A40ED06 /* MeterState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D274093CE124C99B3A9A66FA7D9C5A2D /* MeterState.swift */; };
 		B5F14755A00A0F521481430627A2F4AB /* ProgressViewWithCircularStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD9A47030219226659F60A98BDACA4D0 /* ProgressViewWithCircularStyle.swift */; };
 		B6256E1F2ACA901CD230BA046B234861 /* ListWithSidebarStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66EE4EB8771DC4F7563139BD4EF20206 /* ListWithSidebarStyle.swift */; };
-		B705409E4498A947465BF35874295122 /* UserDataMerger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6699ED777AA16C78714C00B8DE87E1FC /* UserDataMerger.swift */; };
-		B874F080E5FC71676C05D2A87263336C /* PlaybackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A1BE61265D698277D723D6FE46AC42 /* PlaybackInfo.swift */; };
+		B714321D2C38A684C1BA63B96FC9689C /* TrackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49DDD7EB98A9EF49403340E5E02083BC /* TrackInfo.swift */; };
+		B9144DACE0447FB59285BE8F2CE66614 /* Experimentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9F82C6F8BFDB3C5464A093CF27D9E8 /* Experimentation.swift */; };
 		B9281904B0B62DA8948714523DF3922F /* DatePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80072B2D6B255FD309F61DF577651C30 /* DatePicker.swift */; };
 		B9BE0687D6529536498C1AC93415CC7E /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62C37EE80E394D2AF1FCB18042ACB644 /* Utils.swift */; };
-		BB5CA80EEFC7DBF72ED0CE7F6F174A8D /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B9CCCA65689D3F80C49934140F5FC9C /* Event.swift */; };
-		BBA52D2A29E770181D5B30BB8C2DC7FA /* SegmentOwnership.swift in Sources */ = {isa = PBXBuildFile; fileRef = B25EC3DB6CDE0A3F4FC5AD826CFAF456 /* SegmentOwnership.swift */; };
-		BD5DEB6C38EE2FEFB7C8D6852680671F /* AbstractTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 274941A6F8FE9E52A9ED392F2EB984FA /* AbstractTracker.swift */; };
-		BFA343FA42112B43C9E9196564802B3A /* CdpDates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B7C5BA2FCA847F1B61F6443DF724FA /* CdpDates.swift */; };
-		C01428C7454E5214FA6BC62F7F7CA43E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 075FFB6222B2E8D4BE56BC19F7B94E52 /* PrivacyInfo.xcprivacy */; };
+		B9DF5DFA7A5E51BD9D67C2B7ADAA539E /* Date.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2F79AEE50BA47183630890E1B5DA761 /* Date.swift */; };
 		C144DF4B4B7A02135E0BAC639BB7B117 /* PickerWithMenuStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B2AFBD8F7D5C6A35CD9FF13627B65A /* PickerWithMenuStyle.swift */; };
 		C33A0BA7FDB9B3B5F6E4E37D760EE117 /* TextFieldWithVerticalAxis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D2059AFF480161985E44F083FA3C1D6 /* TextFieldWithVerticalAxis.swift */; };
-		CA2D833D9637D46B4231BE705D9DAF54 /* TikOperationFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A94AA39153A9DFE71B9506AA4BBFFCD /* TikOperationFactory.swift */; };
-		CA7459211386D30A2968A6237CEB683F /* CompassTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DBF196490610452BEFB14B89ECF671A /* CompassTracker.swift */; };
+		C826924F8A6D297E4AE2DA3A17CC76D6 /* AbstractTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C401BE8AE9A7E768AD2A4DF3185DEF /* AbstractTracker.swift */; };
+		CB8F9684AC8FB0B1C65B576067FED1CE /* Experience.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB9964713B4E08AF3A1F6E3BAF523ED /* Experience.swift */; };
+		CBE5310BB94F73B2EB8623DC1123CC27 /* ExperienceSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E805011EE17370B5A5575209C99C240 /* ExperienceSelector.swift */; };
 		CC7137E789EE822187AD02E530CC1F69 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		CD6C6E4A593E50D83A6FE3EFC198EC33 /* DatePickerWithFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB85E6B13CF61EAA2AFFC2DA0B04EE5 /* DatePickerWithFieldStyle.swift */; };
+		CDE3F102A355AED1CE45B166B214D12B /* CdpSegmentsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81C08A68B801C538D0D788B7E38E6CCA /* CdpSegmentsStore.swift */; };
+		CE66C177A53E91FDFC905D69296FE30D /* RecirculationLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9548FF13EAABF6B300F9AB2C3B0FF9F5 /* RecirculationLink.swift */; };
 		CE84B129209921B300C8AC6078E526C9 /* Introspect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17972D7C458F2296C4080EC9828CFBE3 /* Introspect.swift */; };
-		CF2C0B442D4CB896C7588D73BED1E964 /* ExperienceContentType.swift in Sources */ = {isa = PBXBuildFile; fileRef = C222DE176AB788B8D5E56712A64BDE79 /* ExperienceContentType.swift */; };
-		D160F99EA6FA510135B759FF6B8DCE04 /* Rfv.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071887B3196AFE86B2C9BAEAC7DB3409 /* Rfv.swift */; };
-		D1E9CCBAC253693F2864247549D7878E /* ExperienceFamily.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B3A93C6A25FD01237D4C0CAB172920 /* ExperienceFamily.swift */; };
-		D223C43184A2E922072586A2B6CB6801 /* Experimentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A07B52061B2B80184A42CF8987049F5 /* Experimentation.swift */; };
+		CF182B83EEB66C796839431DC96C0F54 /* CdpIdentityTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EBBC545120BDA7D90EDDDA1BE7B2B3 /* CdpIdentityTypes.swift */; };
 		D23B1E8A302DB69BAD27F17308531FCE /* View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414A4937E60F42099FAC1953FCD41F68 /* View.swift */; };
-		D2AC6DB29E34D0FCDD3C01D5E8B63ACC /* MarfeelSDK-iOS-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = EB6830C4C6FC106A23A9C7377DE780E3 /* MarfeelSDK-iOS-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		D2CE5212EECA01F44C97E25C46E3A6AA /* FrequencyCapManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12C67FB5DF00C18DC5216643CCCDA602 /* FrequencyCapManager.swift */; };
+		D318CA60C5C664F26370963CB4F3D7AA /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62844F2BA0A19CB0D883A7642DD4391 /* Event.swift */; };
 		D4726FDF3A35463056D8241E0305CBCE /* IntrospectionSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C5D068FE1F93D21DB2937613099E78B /* IntrospectionSelector.swift */; };
 		D9C6E8D3217CA9A1658675D02D50CA44 /* ColorPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0635B729E10E60DAEC2B7E8E0CF32804 /* ColorPicker.swift */; };
-		DDE680523BDBC30F592AB1E860BA7813 /* ReadEditorialsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E26BE67169825C76271218FCD14A4E8 /* ReadEditorialsManager.swift */; };
+		DC349BB202ADBC2650164B6F1278067A /* MultimediaMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 686701963F89C072A9172B67C51BAFD7 /* MultimediaMetadata.swift */; };
 		DDECC8C1931A52655807C75F8199B73B /* Pods-CompassSDK-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E8BC2FA90305C8800DF47AB4212A4B86 /* Pods-CompassSDK-dummy.m */; };
-		E1A3686C96AA5053779041285B2CC7BA /* ExperienceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7C022F446DB452D614DEE7489143610 /* ExperienceType.swift */; };
-		E386119D66B6F5F13863442161104C8C /* CdpServerSegmentsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F649C39013BF9BC148B1BFE2D1F199 /* CdpServerSegmentsStore.swift */; };
+		E098DEDD1E164089C8EF874E2457D7AA /* CompassSDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E5E45BE6218C93E3F27D0738CDC874E /* CompassSDK.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E22485C72EBAFD65B21525B5D8BDBB1E /* RecirculationModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87864DE761C76E226572F35B67E3D3EE /* RecirculationModule.swift */; };
+		E22F47698550525120C91F5DC268CDE7 /* URLRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E86C846DB427014AB2A4DF6051D0CBE /* URLRequest.swift */; };
 		E3B030189C6BBE72A0E0F0DFB0CC5C4A /* Pods-Playground-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = BF0A1B19F8388CA9BF317BAB0B93D2FC /* Pods-Playground-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		E3C10FC62B950A1B859BC62D7DDA1726 /* List.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B9698217E8EDB579C8B51805392B81A /* List.swift */; };
+		E70747DF58177CDBE41E7658EEC90DE4 /* Rfv.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C81F8D32CF51B60B54E000B3E5ADD98 /* Rfv.swift */; };
 		E849A0D75EB65AC24F0DF73A5025D426 /* DatePickerWithCompactStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79FACE6C52C3BB17299A80EA333C6A90 /* DatePickerWithCompactStyle.swift */; };
 		E85C5157017FC1474E92E519AE193E95 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		EAC5CDCA6CF340F9578CA38C4992ADF6 /* Button.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA5B1F5ABDF8BF7030092225A389AF8 /* Button.swift */; };
-		EBC9BA2E483D70E1148DD214D825BDA5 /* MultimediaTrackInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = E42FABF8992E46F36B6D2579D4D064DD /* MultimediaTrackInfo.swift */; };
-		ED2DC878223A350CDB8BFCCBEB7063AD /* CompassTrackerMultimedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF42443221BF4FCB52A6FB5E983597F /* CompassTrackerMultimedia.swift */; };
+		ECEE0210B1C789593C06E05C5276429C /* TrackingConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B14E9F652C4C7C810E831C8A56296 /* TrackingConfig.swift */; };
 		EDA206A0AEC8377631F0267C907AA27B /* Map.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0481EF6230FF02D87A7208393A488EA9 /* Map.swift */; };
 		EE2BEC65248CBCD1D68CF79055B2B1B9 /* IntrospectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC1536E59952E9F46C5B0394102FDFF /* IntrospectionView.swift */; };
+		EFDD6254A57D05240A0EAE7E86DC09F0 /* CdpModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE874A0D9B3484ACA2E69EE6EA09AB7B /* CdpModels.swift */; };
 		F0EC65296A072E9C3B4F97834B4AF60D /* DatePickerWithWheelStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CFAD037DEAFEAF64E504F767332CCAD /* DatePickerWithWheelStyle.swift */; };
-		F8C6F9B2A3C61AA1F3F0B6BEDA0A9CD2 /* Experience.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184C68E1D828C1117524D0CAFEBA3F6C /* Experience.swift */; };
-		FB0D55BA42CD216E479AF767D363C35F /* MeteredCounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F079A6AA41D215CFB5D04E29C0D397B /* MeteredCounter.swift */; };
+		F18DD5919FA7432C846FE33CD2352CBD /* RecirculationApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54363D16E566D5C255676C9529D2FCCE /* RecirculationApiClient.swift */; };
+		F230211B436BCCA8B4549E89572C3E96 /* MeteredCounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D2B6F3C603B0751CAE4C33298F63A6 /* MeteredCounter.swift */; };
+		F44E1F41A6718FBDFBC38F247C9C7604 /* FrequencyCapManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1569C95F0CFE5FD374CE5C45303D377 /* FrequencyCapManager.swift */; };
+		F82718681450BE9DE37908988FD7BE61 /* TikOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCC516F65005713FE1207548961C724 /* TikOperation.swift */; };
+		F847916B3A29C78F206567A35C6B1C86 /* ExperiencesResponseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946C1A927A97DF486F3F33AD713389B5 /* ExperiencesResponseParser.swift */; };
 		FB6C038823C91FC92294F3D231B53C75 /* Pods-CompassSDK-CompassSDKTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D546D43852FE9F293CE228D0CBFD57B0 /* Pods-CompassSDK-CompassSDKTests-dummy.m */; };
 		FCC8CA0EA1B82E90F9C4D090C3165088 /* PlatformVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 683388D98C591939D8DF3786AA6B26A8 /* PlatformVersion.swift */; };
 		FD1000486205CE5FB43FCFA9B024514A /* Window.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F57EBA03356448691D94EDB142B131 /* Window.swift */; };
-		FECE7B80A4705A59817ECB247C5BBE42 /* ExperiencesApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ACA8C9B1E5E8C693B4DA7E708C28B18 /* ExperiencesApiClient.swift */; };
 		FFD210A74F2A9D444C11208F5D1D9507 /* PlatformViewVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 359216D5CCE7A7AEE077B174AECCA8CC /* PlatformViewVersion.swift */; };
-		FFDB249C5945DE894A093DD147AD51EA /* SDKVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0511103822EFDAE6EF3AF8DF71DC8983 /* SDKVersion.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		1DB72E55F3B4F982BB0D37216E852073 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 4BD68C28178D97A4DD85F9AE89868514;
-			remoteInfo = "MarfeelSDK-iOS-marfeelsdk_apple_privacy";
-		};
-		F97933964207C19434BADC52CA9BBACF /* PBXContainerItemProxy */ = {
+		2BF21375519B1928B5981AF43A6FEC72 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = FF94F6BC609DB21F0194205C23064AFC;
 			remoteInfo = SwiftUIIntrospect;
 		};
-		FDBE4E438DFACCCB4A94CBCC9F281F7D /* PBXContainerItemProxy */ = {
+		48562308FC980120E5ACC6D336B894F6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 061ED9BA07A1C062E749CDD1A32C45D4;
 			remoteInfo = "MarfeelSDK-iOS";
 		};
+		8206D3E8788E3AA709C431D7AE0ECB32 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4BD68C28178D97A4DD85F9AE89868514;
+			remoteInfo = "MarfeelSDK-iOS-marfeelsdk_apple_privacy";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		0481EF6230FF02D87A7208393A488EA9 /* Map.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Map.swift; path = Sources/ViewTypes/Map.swift; sourceTree = "<group>"; };
-		0511103822EFDAE6EF3AF8DF71DC8983 /* SDKVersion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SDKVersion.swift; path = CompassSDK/SDKVersion.swift; sourceTree = "<group>"; };
-		054F0987D581E8EA600E557C5B501890 /* Date.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Date.swift; sourceTree = "<group>"; };
 		0635B729E10E60DAEC2B7E8E0CF32804 /* ColorPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ColorPicker.swift; path = Sources/ViewTypes/ColorPicker.swift; sourceTree = "<group>"; };
-		071887B3196AFE86B2C9BAEAC7DB3409 /* Rfv.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Rfv.swift; sourceTree = "<group>"; };
-		075FFB6222B2E8D4BE56BC19F7B94E52 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = CompassSDK/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		08660F11D3510F73D37218F11D321020 /* RecirculationLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecirculationLink.swift; sourceTree = "<group>"; };
-		0ACA8C9B1E5E8C693B4DA7E708C28B18 /* ExperiencesApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperiencesApiClient.swift; sourceTree = "<group>"; };
+		07C5D12E96673D92B574B73F3A9CD604 /* ExperienceType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceType.swift; sourceTree = "<group>"; };
 		0AE6D5A308615281218761CDAC9DCBF6 /* ListWithBorderedStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListWithBorderedStyle.swift; path = Sources/ViewTypes/ListWithBorderedStyle.swift; sourceTree = "<group>"; };
 		0C65520F875FE4CAAD37DF1ECA4F6440 /* DatePickerWithStepperFieldStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DatePickerWithStepperFieldStyle.swift; path = Sources/ViewTypes/DatePickerWithStepperFieldStyle.swift; sourceTree = "<group>"; };
-		0C6B7D2EDF77126AA0B92ED7D1A5BEB9 /* CdpManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpManager.swift; sourceTree = "<group>"; };
 		0F2CB8D6D6B85F74D46232C4EA5314C6 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MarfeelSDK-iOS-marfeelsdk_apple_privacy"; path = marfeelsdk_apple_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
-		110116892118767562FFE9789C60CD69 /* RecirculationApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecirculationApiClient.swift; sourceTree = "<group>"; };
 		11EE30F890448786348A28985D6B420A /* Pods-CompassSDK-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CompassSDK-Info.plist"; sourceTree = "<group>"; };
 		121D89BF80EC22BE17834919CBBEC48C /* Pods-CompassSDK */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-CompassSDK"; path = Pods_CompassSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		125B736D446433274D6C75D1E2F7BEF1 /* MeterState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MeterState.swift; sourceTree = "<group>"; };
-		12C67FB5DF00C18DC5216643CCCDA602 /* FrequencyCapManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FrequencyCapManager.swift; sourceTree = "<group>"; };
+		158E9E520E35BB237AFC51CF210340F3 /* CdpConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpConstants.swift; sourceTree = "<group>"; };
 		17972D7C458F2296C4080EC9828CFBE3 /* Introspect.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Introspect.swift; path = Sources/Introspect.swift; sourceTree = "<group>"; };
-		17B3A93C6A25FD01237D4C0CAB172920 /* ExperienceFamily.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceFamily.swift; sourceTree = "<group>"; };
-		184C68E1D828C1117524D0CAFEBA3F6C /* Experience.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Experience.swift; sourceTree = "<group>"; };
-		18B7C5BA2FCA847F1B61F6443DF724FA /* CdpDates.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpDates.swift; sourceTree = "<group>"; };
-		198EAFD6C23E196B31CCC2C9BCBE6E79 /* CdpConsentModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpConsentModels.swift; sourceTree = "<group>"; };
+		18F2841786D53F4E4CDA6F371AFBB5ED /* Codable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Codable.swift; sourceTree = "<group>"; };
 		19D3B284F6E05501161EBB21321CDC05 /* Pods-CompassSDK-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CompassSDK-acknowledgements.markdown"; sourceTree = "<group>"; };
 		1A5B037CECC6EB83265B0D39A2270F18 /* Table.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Table.swift; path = Sources/ViewTypes/Table.swift; sourceTree = "<group>"; };
 		1C8031220F7ECC04F0D76F050E0655F4 /* SwiftUIIntrospect */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SwiftUIIntrospect; path = SwiftUIIntrospect.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		1CC527F634FE5696D80317ABD30F3B85 /* ExperienceSelector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceSelector.swift; sourceTree = "<group>"; };
-		1E65BACF748B99AF971500D32326069D /* TrackingConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrackingConfig.swift; sourceTree = "<group>"; };
+		1E5E45BE6218C93E3F27D0738CDC874E /* CompassSDK.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CompassSDK.h; path = CompassSDK/CompassSDK.h; sourceTree = "<group>"; };
 		2337BCE5EA0AFD03F8361BB8CA716188 /* SwiftUIIntrospect-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SwiftUIIntrospect-dummy.m"; sourceTree = "<group>"; };
-		23C849EFFA84D066A506A8B1B2D562D9 /* CdpModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpModels.swift; sourceTree = "<group>"; };
-		26886681BEF2D70F25C2C8E30D253FB9 /* MultimediaItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MultimediaItem.swift; sourceTree = "<group>"; };
-		274941A6F8FE9E52A9ED392F2EB984FA /* AbstractTracker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AbstractTracker.swift; sourceTree = "<group>"; };
+		275B78B793DB5BEB3D0F096F0902FDC3 /* Recirculation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Recirculation.swift; sourceTree = "<group>"; };
 		27B074E68C4C5B1DB50F12EDEF0B45C3 /* Pods-Playground.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Playground.release.xcconfig"; sourceTree = "<group>"; };
-		28BE11FF01C1D6CF90ACF26B57798D1D /* CdpHash.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpHash.swift; sourceTree = "<group>"; };
+		2A8C8624BE3DB8FD7259BF848CEEAB11 /* Bundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Bundle.swift; sourceTree = "<group>"; };
 		2B9698217E8EDB579C8B51805392B81A /* List.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = List.swift; path = Sources/ViewTypes/List.swift; sourceTree = "<group>"; };
-		2B9CCCA65689D3F80C49934140F5FC9C /* Event.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
 		2C9CB4E010EA5C478480AFD7960F3974 /* Pods-CompassSDK-CompassSDKTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CompassSDK-CompassSDKTests.debug.xcconfig"; sourceTree = "<group>"; };
 		2DB85E6B13CF61EAA2AFFC2DA0B04EE5 /* DatePickerWithFieldStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DatePickerWithFieldStyle.swift; path = Sources/ViewTypes/DatePickerWithFieldStyle.swift; sourceTree = "<group>"; };
 		2DE73D08C3912280DB0DA0205A70B1E7 /* PickerWithSegmentedStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PickerWithSegmentedStyle.swift; path = Sources/ViewTypes/PickerWithSegmentedStyle.swift; sourceTree = "<group>"; };
-		2F079A6AA41D215CFB5D04E29C0D397B /* MeteredCounter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MeteredCounter.swift; sourceTree = "<group>"; };
-		2F15645015EA79079C66643ABFBB00EC /* ExperienceFilter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceFilter.swift; sourceTree = "<group>"; };
-		2FAF7E27C2ACB6CC54BCD504396F66F8 /* CompassStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompassStorage.swift; sourceTree = "<group>"; };
-		2FFA20BFA43DBE5E6BDCF4C991486115 /* RecirculationModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecirculationModule.swift; sourceTree = "<group>"; };
-		31B43E0F7AE05E42AF5EAE05C1DBA43D /* CdpConsentMemoryStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpConsentMemoryStore.swift; sourceTree = "<group>"; };
-		3223AFDFDC6FE0F60CCBB39BF2646C52 /* CdpConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpConstants.swift; sourceTree = "<group>"; };
+		2E805011EE17370B5A5575209C99C240 /* ExperienceSelector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceSelector.swift; sourceTree = "<group>"; };
 		359216D5CCE7A7AEE077B174AECCA8CC /* PlatformViewVersion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlatformViewVersion.swift; path = Sources/PlatformViewVersion.swift; sourceTree = "<group>"; };
 		369F5C523C086E6C752FDE9D45CF397E /* SearchField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SearchField.swift; path = Sources/ViewTypes/SearchField.swift; sourceTree = "<group>"; };
 		3733C70FFFCC078D28A0BA3315140C38 /* Pods-Playground-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Playground-Info.plist"; sourceTree = "<group>"; };
+		37FC1923752F90094C39299096EB0F23 /* MarfeelSDK-iOS-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MarfeelSDK-iOS-dummy.m"; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		3A1722BE69C072E95D5D1AE2BCA309F2 /* ViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ViewController.swift; path = Sources/ViewTypes/ViewController.swift; sourceTree = "<group>"; };
 		3BB36DAB2B13E62F851FC2BFD8157B75 /* NavigationViewWithStackStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NavigationViewWithStackStyle.swift; path = Sources/ViewTypes/NavigationViewWithStackStyle.swift; sourceTree = "<group>"; };
 		3CA0351572BE29991CEDA9CA21C4EAA1 /* Sheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Sheet.swift; path = Sources/ViewTypes/Sheet.swift; sourceTree = "<group>"; };
 		3D2059AFF480161985E44F083FA3C1D6 /* TextFieldWithVerticalAxis.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextFieldWithVerticalAxis.swift; path = Sources/ViewTypes/TextFieldWithVerticalAxis.swift; sourceTree = "<group>"; };
-		3DBF196490610452BEFB14B89ECF671A /* CompassTracker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompassTracker.swift; sourceTree = "<group>"; };
 		3E392D2C5B8EC0B3DDF0D8967122437A /* ToggleWithSwitchStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ToggleWithSwitchStyle.swift; path = Sources/ViewTypes/ToggleWithSwitchStyle.swift; sourceTree = "<group>"; };
-		3F7B41E79501D3179DC5EB96958FE4E3 /* CompassSDK.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CompassSDK.h; path = CompassSDK/CompassSDK.h; sourceTree = "<group>"; };
 		3F9D2C2CDEC6F8C318BBA0FB52EFAD1D /* ListWithGroupedStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListWithGroupedStyle.swift; path = Sources/ViewTypes/ListWithGroupedStyle.swift; sourceTree = "<group>"; };
 		3FA5B1F5ABDF8BF7030092225A389AF8 /* Button.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Button.swift; path = Sources/ViewTypes/Button.swift; sourceTree = "<group>"; };
 		3FE27BEC658B68BF303D22951FF6B1FC /* NavigationStack.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NavigationStack.swift; path = Sources/ViewTypes/NavigationStack.swift; sourceTree = "<group>"; };
-		3FE57C61B12C62109B1CC800CCEB5177 /* MarfeelSDK-iOS-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MarfeelSDK-iOS-Info.plist"; sourceTree = "<group>"; };
 		414A4937E60F42099FAC1953FCD41F68 /* View.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = View.swift; path = Sources/ViewTypes/View.swift; sourceTree = "<group>"; };
-		42E8D1D27276FCFB34217829FBCCB57F /* NetworkInfoProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NetworkInfoProvider.swift; sourceTree = "<group>"; };
+		41639548C1F599E1D9459B47FD6CBBFD /* MarfeelSDK-iOS.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "MarfeelSDK-iOS.modulemap"; sourceTree = "<group>"; };
+		46EBBC545120BDA7D90EDDDA1BE7B2B3 /* CdpIdentityTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpIdentityTypes.swift; sourceTree = "<group>"; };
+		470F1F86B410C5022C263E61B975087A /* CdpMirrorStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpMirrorStore.swift; sourceTree = "<group>"; };
+		48C98882A6E8FC75936D548F1FEE6456 /* NetworkInfoProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NetworkInfoProvider.swift; sourceTree = "<group>"; };
+		49DDD7EB98A9EF49403340E5E02083BC /* TrackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrackInfo.swift; sourceTree = "<group>"; };
 		4A0D9FBF2FCFBDEEFA7BEE46A014B785 /* IntrospectableViewType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IntrospectableViewType.swift; path = Sources/IntrospectableViewType.swift; sourceTree = "<group>"; };
-		4E26BE67169825C76271218FCD14A4E8 /* ReadEditorialsManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReadEditorialsManager.swift; sourceTree = "<group>"; };
-		4FC8CD9DDC3E6A448E6E4F035AC94B19 /* CdpMetersStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpMetersStore.swift; sourceTree = "<group>"; };
-		52D3FC4F1F55681E38336079CFCDF752 /* GetRFV.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GetRFV.swift; sourceTree = "<group>"; };
+		4BAAA6B750FE3E5A56BE0BFBD3348CAE /* CdpMetersStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpMetersStore.swift; sourceTree = "<group>"; };
+		4D3A77D1E7CB55EF4A83325F6D602396 /* ExperimentManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperimentManager.swift; sourceTree = "<group>"; };
+		50C049A368A98A927F179EF4282AC62C /* CdpServerSegmentsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpServerSegmentsStore.swift; sourceTree = "<group>"; };
+		525277F8595E92FB4FCB81531577693A /* MarfeelSDK-iOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "MarfeelSDK-iOS.debug.xcconfig"; sourceTree = "<group>"; };
 		5309519D1ECE75303D2A94FBDD2DA4DA /* SignInWithAppleButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SignInWithAppleButton.swift; path = Sources/ViewTypes/SignInWithAppleButton.swift; sourceTree = "<group>"; };
-		53D6A1D1E581DD1287082F0E3CD0D8CA /* IngestTrackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngestTrackInfo.swift; sourceTree = "<group>"; };
+		54363D16E566D5C255676C9529D2FCCE /* RecirculationApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecirculationApiClient.swift; sourceTree = "<group>"; };
+		58272F004FF031F27CCB0CEE0ED17B18 /* MultimediaTrackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MultimediaTrackInfo.swift; sourceTree = "<group>"; };
 		5830A98C4D6F9634185DE7E9B678116C /* RuntimeWarnings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RuntimeWarnings.swift; path = Sources/RuntimeWarnings.swift; sourceTree = "<group>"; };
+		5A330FB3CF01703DBFD1BE77B6186964 /* Newsletters.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Newsletters.swift; sourceTree = "<group>"; };
 		5D76D5F95984629A2228EEE2B4D6675A /* Pods-CompassSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CompassSDK.debug.xcconfig"; sourceTree = "<group>"; };
-		5E5FEB53E06B89D61BD27428E71295F1 /* MarfeelSDK-iOS-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MarfeelSDK-iOS-prefix.pch"; sourceTree = "<group>"; };
-		5E6070952B8C18ED4ED547A936DD6D44 /* CdpServerPropertiesStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpServerPropertiesStore.swift; sourceTree = "<group>"; };
-		5F001B186AB888E51AC4870B05257685 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		5E3B45B063C96171EC8142289CDF2254 /* ContentResolver.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentResolver.swift; sourceTree = "<group>"; };
 		5F168D7A9984B72D6851C66DD80F852C /* MarfeelSDK-iOS */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "MarfeelSDK-iOS"; path = MarfeelSDK_iOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		6042FA70CE79BB762873D9367DF49003 /* SwiftUIIntrospect-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SwiftUIIntrospect-prefix.pch"; sourceTree = "<group>"; };
+		60BF9DF3B6B6B70D5C5CE2FDDCE74D7B /* ExperienceContentType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceContentType.swift; sourceTree = "<group>"; };
+		61D4C1628438AC2EC9A450752C9CDC30 /* CdpConsentMemoryStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpConsentMemoryStore.swift; sourceTree = "<group>"; };
 		62C37EE80E394D2AF1FCB18042ACB644 /* Utils.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Utils.swift; path = Sources/Utils.swift; sourceTree = "<group>"; };
 		653182C2D23D8AF6A8BC30E671999D79 /* SwiftUIIntrospect-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SwiftUIIntrospect-Info.plist"; sourceTree = "<group>"; };
-		6699ED777AA16C78714C00B8DE87E1FC /* UserDataMerger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDataMerger.swift; sourceTree = "<group>"; };
-		66E86892B1B7C9AAD6606F48C372DA2E /* MultimediaMetadata.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MultimediaMetadata.swift; sourceTree = "<group>"; };
 		66EE4EB8771DC4F7563139BD4EF20206 /* ListWithSidebarStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListWithSidebarStyle.swift; path = Sources/ViewTypes/ListWithSidebarStyle.swift; sourceTree = "<group>"; };
 		683388D98C591939D8DF3786AA6B26A8 /* PlatformVersion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlatformVersion.swift; path = Sources/PlatformVersion.swift; sourceTree = "<group>"; };
-		694D42380F913C25065BD94DAFA4E0EB /* ExperienceFilterOperator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceFilterOperator.swift; sourceTree = "<group>"; };
+		684095A00021A7F67EB0AC8F0CA3A12F /* NewsletterModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NewsletterModels.swift; sourceTree = "<group>"; };
+		686701963F89C072A9172B67C51BAFD7 /* MultimediaMetadata.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MultimediaMetadata.swift; sourceTree = "<group>"; };
 		69BCF4361F0F4D9654A9FAE96F0E9979 /* FullScreenCover.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FullScreenCover.swift; path = Sources/ViewTypes/FullScreenCover.swift; sourceTree = "<group>"; };
 		69D6D7BE7BA3217360E114C963429247 /* NavigationSplitView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NavigationSplitView.swift; path = Sources/ViewTypes/NavigationSplitView.swift; sourceTree = "<group>"; };
 		6A8033549A17DA4B55C21FEC24DA1C98 /* Pods-CompassSDK-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CompassSDK-acknowledgements.plist"; sourceTree = "<group>"; };
-		6D352ABCD643EDFF93DFF53DBA0EE9DC /* Cdp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Cdp.swift; sourceTree = "<group>"; };
+		6C81F8D32CF51B60B54E000B3E5ADD98 /* Rfv.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Rfv.swift; sourceTree = "<group>"; };
+		6D02614749628C8BC047D2B5011D286C /* ExperienceFilterOperator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceFilterOperator.swift; sourceTree = "<group>"; };
+		6F0D7F75F6D6DB6F6B1E41F2A20C4761 /* CompassTrackerMultimedia.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompassTrackerMultimedia.swift; sourceTree = "<group>"; };
 		6F1D9B63B881FD579C2C4B74AAAB5E86 /* SwiftUIIntrospect.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SwiftUIIntrospect.release.xcconfig; sourceTree = "<group>"; };
 		713DFE1709293CC29DC15CE04C04407E /* Toggle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Toggle.swift; path = Sources/ViewTypes/Toggle.swift; sourceTree = "<group>"; };
+		72AC9552CF3C6E6C5631B7AE1DF3A8CE /* CdpServerPropertiesStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpServerPropertiesStore.swift; sourceTree = "<group>"; };
 		7318799C58745A5633491E8023E69C7C /* ListCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListCell.swift; path = Sources/ViewTypes/ListCell.swift; sourceTree = "<group>"; };
-		786E742C812B37FE56CC926EF3242AF8 /* ApiRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ApiRouter.swift; sourceTree = "<group>"; };
+		74D2B6F3C603B0751CAE4C33298F63A6 /* MeteredCounter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MeteredCounter.swift; sourceTree = "<group>"; };
+		78DB8C83F99C281576141A6A460BB082 /* CompassTracker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompassTracker.swift; sourceTree = "<group>"; };
 		79FACE6C52C3BB17299A80EA333C6A90 /* DatePickerWithCompactStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DatePickerWithCompactStyle.swift; path = Sources/ViewTypes/DatePickerWithCompactStyle.swift; sourceTree = "<group>"; };
-		7A22729A3F3CD089EB56ABDF4DE6EDE8 /* MarfeelSDK-iOS.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "MarfeelSDK-iOS.modulemap"; sourceTree = "<group>"; };
-		7A94AA39153A9DFE71B9506AA4BBFFCD /* TikOperationFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TikOperationFactory.swift; sourceTree = "<group>"; };
 		7AE67FA85F08027C69B02A5EE591C8B5 /* Pods-CompassSDK-CompassSDKTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-CompassSDK-CompassSDKTests.modulemap"; sourceTree = "<group>"; };
 		7B6049C0EF4193F639C9D0FE1DA791E3 /* Pods-Playground-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Playground-acknowledgements.markdown"; sourceTree = "<group>"; };
-		7EF580412B59D0F0A515F10FFD0F7CE2 /* Bundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Bundle.swift; sourceTree = "<group>"; };
 		80072B2D6B255FD309F61DF577651C30 /* DatePicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DatePicker.swift; path = Sources/ViewTypes/DatePicker.swift; sourceTree = "<group>"; };
-		8173840700338C2E18E1582B136A2BD3 /* UserResetter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserResetter.swift; sourceTree = "<group>"; };
+		80EB926F5A04CA2B1288CDEB7BA04163 /* UserResetter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserResetter.swift; sourceTree = "<group>"; };
+		80FB91A9A504171D5CEC40E6845CF3F7 /* MultimediaItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MultimediaItem.swift; sourceTree = "<group>"; };
+		81325D42BAB658A6A4262484C16890E5 /* MarfeelSDK-iOS-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MarfeelSDK-iOS-prefix.pch"; sourceTree = "<group>"; };
+		81C08A68B801C538D0D788B7E38E6CCA /* CdpSegmentsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpSegmentsStore.swift; sourceTree = "<group>"; };
 		82B3DFC03689B051CFD590084B3B8D0B /* FormWithGroupedStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FormWithGroupedStyle.swift; path = Sources/ViewTypes/FormWithGroupedStyle.swift; sourceTree = "<group>"; };
 		830F3BE67EA43D99701334BA9467E07A /* ToggleWithButtonStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ToggleWithButtonStyle.swift; path = Sources/ViewTypes/ToggleWithButtonStyle.swift; sourceTree = "<group>"; };
 		836E05CBF8571FDA83B185194FA09E15 /* Pods-Playground */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-Playground"; path = Pods_Playground.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		83B2AFBD8F7D5C6A35CD9FF13627B65A /* PickerWithMenuStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PickerWithMenuStyle.swift; path = Sources/ViewTypes/PickerWithMenuStyle.swift; sourceTree = "<group>"; };
 		849D9EDE62D5E76E512A00BD20792202 /* Popover.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Popover.swift; path = Sources/ViewTypes/Popover.swift; sourceTree = "<group>"; };
 		84A4944A2C382A59CB8266072BB8AFE0 /* Stepper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Stepper.swift; path = Sources/ViewTypes/Stepper.swift; sourceTree = "<group>"; };
-		88CCC6B73DC2429531CCC84F35516707 /* CdpApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpApiClient.swift; sourceTree = "<group>"; };
-		8A07B52061B2B80184A42CF8987049F5 /* Experimentation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Experimentation.swift; sourceTree = "<group>"; };
-		8AB2B39FDA8D4B070002D6C6FEAD0D1E /* ExperimentManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperimentManager.swift; sourceTree = "<group>"; };
-		8AF42443221BF4FCB52A6FB5E983597F /* CompassTrackerMultimedia.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompassTrackerMultimedia.swift; sourceTree = "<group>"; };
-		8C07F9D5A33592352E1360F5FCC18846 /* TrackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrackInfo.swift; sourceTree = "<group>"; };
+		87864DE761C76E226572F35B67E3D3EE /* RecirculationModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecirculationModule.swift; sourceTree = "<group>"; };
 		8C5D068FE1F93D21DB2937613099E78B /* IntrospectionSelector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IntrospectionSelector.swift; path = Sources/IntrospectionSelector.swift; sourceTree = "<group>"; };
 		8E7B674F1ABB97EA549E8DA9040E03F0 /* SwiftUIIntrospect.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SwiftUIIntrospect.debug.xcconfig; sourceTree = "<group>"; };
 		8F090FFBD9BFB8484FDDCCE23C3F223C /* SecureField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SecureField.swift; path = Sources/ViewTypes/SecureField.swift; sourceTree = "<group>"; };
-		90449AFCDEFEB2D9F2C06E942C2B8BCA /* CdpIdentityTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpIdentityTypes.swift; sourceTree = "<group>"; };
-		9143E73BDEE6252C406A4C43BDDDF2E3 /* LICENSE.md */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE.md; sourceTree = "<group>"; };
+		90659E024A76FC3EAC048B1661D5C514 /* Cdp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Cdp.swift; sourceTree = "<group>"; };
+		93012B45552215D719AA90B5A43A1455 /* UserDataMerger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDataMerger.swift; sourceTree = "<group>"; };
+		9322774A063ED59B62649B9A4FD3082D /* WholeModuleAugmenter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WholeModuleAugmenter.swift; sourceTree = "<group>"; };
 		93EF4BB545D86754EE4E045455A35696 /* NavigationViewWithColumnsStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NavigationViewWithColumnsStyle.swift; path = Sources/ViewTypes/NavigationViewWithColumnsStyle.swift; sourceTree = "<group>"; };
+		946C1A927A97DF486F3F33AD713389B5 /* ExperiencesResponseParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperiencesResponseParser.swift; sourceTree = "<group>"; };
+		9548FF13EAABF6B300F9AB2C3B0FF9F5 /* RecirculationLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecirculationLink.swift; sourceTree = "<group>"; };
+		963F159B61952ED30132FDC1FB550066 /* CompassStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CompassStorage.swift; sourceTree = "<group>"; };
+		977EB8A3A8E22ADE591E1E4FE5B20239 /* TikOperationFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TikOperationFactory.swift; sourceTree = "<group>"; };
 		98007A127CA65D47DC9B6F4F851BC0CF /* TabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TabView.swift; path = Sources/ViewTypes/TabView.swift; sourceTree = "<group>"; };
-		98CE69581507E63F30760AD487769B99 /* TikOperation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TikOperation.swift; sourceTree = "<group>"; };
 		9BCB3D4D42DB328FB86B37D0E743634C /* Slider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Slider.swift; path = Sources/ViewTypes/Slider.swift; sourceTree = "<group>"; };
 		9C73B0F5F6D7BAB50267F14A52E6A902 /* VideoPlayer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = VideoPlayer.swift; path = Sources/ViewTypes/VideoPlayer.swift; sourceTree = "<group>"; };
 		9CFAD037DEAFEAF64E504F767332CCAD /* DatePickerWithWheelStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DatePickerWithWheelStyle.swift; path = Sources/ViewTypes/DatePickerWithWheelStyle.swift; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E4DC113AABDCAC9EA374D0C73D931BB /* GetRFV.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GetRFV.swift; sourceTree = "<group>"; };
+		9E86C846DB427014AB2A4DF6051D0CBE /* URLRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = URLRequest.swift; sourceTree = "<group>"; };
+		A06B14E9F652C4C7C810E831C8A56296 /* TrackingConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrackingConfig.swift; sourceTree = "<group>"; };
+		A26AE642C97336A102CB537F8F62BF5A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = CompassSDK/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A2CDC6867B8C121B5F4A8C94EE1C8FAE /* PlatformView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlatformView.swift; path = Sources/PlatformView.swift; sourceTree = "<group>"; };
-		A51CA56A7307A218E100A6714F0DE925 /* PListStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PListStorage.swift; sourceTree = "<group>"; };
 		A5A8E54301ECB33B62C7E48030A5777B /* ListWithInsetGroupedStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListWithInsetGroupedStyle.swift; path = Sources/ViewTypes/ListWithInsetGroupedStyle.swift; sourceTree = "<group>"; };
+		A5D141691D032BC315FD187824D1176D /* IngestTrackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IngestTrackInfo.swift; sourceTree = "<group>"; };
 		A6E834BA1D4021EBFF590A0E25212FE9 /* Pods-CompassSDK-CompassSDKTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CompassSDK-CompassSDKTests-Info.plist"; sourceTree = "<group>"; };
 		A83A415483713848F734A74FCA8A2994 /* SwiftUIIntrospect-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SwiftUIIntrospect-umbrella.h"; sourceTree = "<group>"; };
-		AB8E27811676B095E445E3052F0E7E01 /* MarfeelSDK-iOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "MarfeelSDK-iOS.debug.xcconfig"; sourceTree = "<group>"; };
-		AD455F0B687FC48B491C9FB26064D51D /* AppLifecycleNotifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLifecycleNotifier.swift; sourceTree = "<group>"; };
+		ABAB42FBA12B6BBA15492493ED5D75B8 /* ExperiencesApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperiencesApiClient.swift; sourceTree = "<group>"; };
+		ABE31E9AEF6A33DD007704DF19AC9096 /* ExperienceFilter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceFilter.swift; sourceTree = "<group>"; };
+		AD721E473C01156B676800029F4CEA4D /* SendTik.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SendTik.swift; sourceTree = "<group>"; };
+		ADDEDC3C92057C4FB655FC561DC2578C /* MarfeelSDK-iOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "MarfeelSDK-iOS.release.xcconfig"; sourceTree = "<group>"; };
 		B2384C9AB675AC48FA42DABC995EA22A /* Pods-CompassSDK-CompassSDKTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-CompassSDK-CompassSDKTests-umbrella.h"; sourceTree = "<group>"; };
 		B25651B744A91C05E66DB8D9DD8F7ECF /* TextEditor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextEditor.swift; path = Sources/ViewTypes/TextEditor.swift; sourceTree = "<group>"; };
-		B25EC3DB6CDE0A3F4FC5AD826CFAF456 /* SegmentOwnership.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SegmentOwnership.swift; sourceTree = "<group>"; };
-		B2A6D23C1C2601CF549BD0FE605334FA /* CdpMirrorStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpMirrorStore.swift; sourceTree = "<group>"; };
-		B3C62659868116DCE9FF48C7E9636005 /* MarfeelSDK-iOS.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = "MarfeelSDK-iOS.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		B2F79AEE50BA47183630890E1B5DA761 /* Date.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Date.swift; sourceTree = "<group>"; };
 		B6B926B0F188178A6BB0B2E21A83674C /* Pods-Playground-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Playground-acknowledgements.plist"; sourceTree = "<group>"; };
+		B6BB313ADF996B5CE17C2EFF83FAC534 /* CdpManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpManager.swift; sourceTree = "<group>"; };
 		B74B0162F9EE69ED0DB8CB8FE42ACE56 /* SwiftUIIntrospect.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SwiftUIIntrospect.modulemap; sourceTree = "<group>"; };
 		B88EE55A84BF74614F4A73D39619B04A /* Pods-CompassSDK-CompassSDKTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CompassSDK-CompassSDKTests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		B93A03ADC0221913E41083F49A202DB6 /* PageControl.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PageControl.swift; path = Sources/ViewTypes/PageControl.swift; sourceTree = "<group>"; };
+		B96566730FE8F6D2D856AC111B0E1F59 /* CdpDates.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpDates.swift; sourceTree = "<group>"; };
+		B9737DC2B5775FCF4A9B1CFCBBB90C5E /* ApiRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ApiRouter.swift; sourceTree = "<group>"; };
+		BA3B9F4F9A85DF5A03E69F49EA70A42E /* Type.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Type.swift; sourceTree = "<group>"; };
+		BABF5BDDBFFB00DB363B192C96298123 /* SDKVersion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SDKVersion.swift; path = CompassSDK/SDKVersion.swift; sourceTree = "<group>"; };
 		BCC1536E59952E9F46C5B0394102FDFF /* IntrospectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IntrospectionView.swift; path = Sources/IntrospectionView.swift; sourceTree = "<group>"; };
-		BD2FFFF51CFCC92586B10EC18F83374C /* ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist"; sourceTree = "<group>"; };
 		BD57A25DB4906E183D179457BFE23DF9 /* Form.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Form.swift; path = Sources/ViewTypes/Form.swift; sourceTree = "<group>"; };
 		BD9A47030219226659F60A98BDACA4D0 /* ProgressViewWithCircularStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProgressViewWithCircularStyle.swift; path = Sources/ViewTypes/ProgressViewWithCircularStyle.swift; sourceTree = "<group>"; };
+		BE85581F18BD86F788CEB159AD6A28AA /* Experiences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Experiences.swift; sourceTree = "<group>"; };
 		BF0A1B19F8388CA9BF317BAB0B93D2FC /* Pods-Playground-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Playground-umbrella.h"; sourceTree = "<group>"; };
-		C06E2F3D84688F5138A11565DF090892 /* Type.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Type.swift; sourceTree = "<group>"; };
-		C222DE176AB788B8D5E56712A64BDE79 /* ExperienceContentType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceContentType.swift; sourceTree = "<group>"; };
 		C4DB3B2130B9B66DD0B33E952E8D893A /* Pods-Playground.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Playground.debug.xcconfig"; sourceTree = "<group>"; };
 		C5921AD2CE1AD02CD6845B472ADB089D /* PickerWithWheelStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PickerWithWheelStyle.swift; path = Sources/ViewTypes/PickerWithWheelStyle.swift; sourceTree = "<group>"; };
 		C6741F982A6B2DE02B97E2F903CF33B8 /* DatePickerWithGraphicalStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DatePickerWithGraphicalStyle.swift; path = Sources/ViewTypes/DatePickerWithGraphicalStyle.swift; sourceTree = "<group>"; };
 		C69DA08B15285F9048CAD91D2A024037 /* Pods-Playground-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Playground-dummy.m"; sourceTree = "<group>"; };
 		C6EDFEEA9FC9B22FD45AB21C95453126 /* Pods-CompassSDK-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-CompassSDK-umbrella.h"; sourceTree = "<group>"; };
 		C6F9B6F7E98CA5A7566D35360686FAA9 /* Pods-CompassSDK-CompassSDKTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-CompassSDK-CompassSDKTests"; path = Pods_CompassSDK_CompassSDKTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		C7A1BE61265D698277D723D6FE46AC42 /* PlaybackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaybackInfo.swift; sourceTree = "<group>"; };
+		C7481F0598BE5AF525F71EDEA16CB6FD /* ExperimentEvaluator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperimentEvaluator.swift; sourceTree = "<group>"; };
+		C9A87ED0F49F26E3723CD555996F72C6 /* ExperienceFamily.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceFamily.swift; sourceTree = "<group>"; };
 		CB136E0F72F1F2D523D974FDE2F7379E /* Pods-CompassSDK-CompassSDKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CompassSDK-CompassSDKTests.release.xcconfig"; sourceTree = "<group>"; };
-		CCFFA71237A58BBC83F65932AE58C42C /* ExperiencesResponseParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperiencesResponseParser.swift; sourceTree = "<group>"; };
+		CBCC516F65005713FE1207548961C724 /* TikOperation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TikOperation.swift; sourceTree = "<group>"; };
+		CC9F82C6F8BFDB3C5464A093CF27D9E8 /* Experimentation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Experimentation.swift; sourceTree = "<group>"; };
 		CDA9E2601106109B1C7EC988755513F9 /* Pods-CompassSDK-CompassSDKTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CompassSDK-CompassSDKTests-acknowledgements.plist"; sourceTree = "<group>"; };
-		D1CC4346156ACF39A47DA5A63E707C0C /* ContentResolver.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentResolver.swift; sourceTree = "<group>"; };
-		D2F649C39013BF9BC148B1BFE2D1F199 /* CdpServerSegmentsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpServerSegmentsStore.swift; sourceTree = "<group>"; };
+		CE874A0D9B3484ACA2E69EE6EA09AB7B /* CdpModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpModels.swift; sourceTree = "<group>"; };
+		CFB9964713B4E08AF3A1F6E3BAF523ED /* Experience.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Experience.swift; sourceTree = "<group>"; };
+		D274093CE124C99B3A9A66FA7D9C5A2D /* MeterState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MeterState.swift; sourceTree = "<group>"; };
+		D27EA273A8437E66636871BF942FC7D4 /* PlaybackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaybackInfo.swift; sourceTree = "<group>"; };
 		D546D43852FE9F293CE228D0CBFD57B0 /* Pods-CompassSDK-CompassSDKTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CompassSDK-CompassSDKTests-dummy.m"; sourceTree = "<group>"; };
 		D59229D96D29A627CAF5AD616905E0E7 /* ListWithInsetStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListWithInsetStyle.swift; path = Sources/ViewTypes/ListWithInsetStyle.swift; sourceTree = "<group>"; };
 		D70F1ECFF7A806F64474ED95EF7590C1 /* Pods-CompassSDK.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-CompassSDK.modulemap"; sourceTree = "<group>"; };
 		D75BBD54A0B43A4C194D8FC762618E4A /* ScrollView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScrollView.swift; path = Sources/ViewTypes/ScrollView.swift; sourceTree = "<group>"; };
-		D7956A9EBB0E3D796524D98E709A9161 /* Codable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Codable.swift; sourceTree = "<group>"; };
-		D7C022F446DB452D614DEE7489143610 /* ExperienceType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperienceType.swift; sourceTree = "<group>"; };
-		D9241713F8DBDE44735AD752F516224E /* SendTik.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SendTik.swift; sourceTree = "<group>"; };
 		D94B65081850CC85B4C3117E0632773E /* Pods-CompassSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CompassSDK.release.xcconfig"; sourceTree = "<group>"; };
-		DC8F954E01BD229631E399B96AEFDE69 /* Experiences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Experiences.swift; sourceTree = "<group>"; };
+		DB47F91CD8716BF73E9D4A4346577440 /* ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist"; sourceTree = "<group>"; };
+		DBC30731C93B3CE919446AC373FB75B8 /* CdpConsentModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpConsentModels.swift; sourceTree = "<group>"; };
 		DDDC2601E7E34BDF452C59F4358E1F2A /* TextField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextField.swift; path = Sources/ViewTypes/TextField.swift; sourceTree = "<group>"; };
-		E318A71AB65EDCB1F7B676CFFF9478E2 /* ExperimentEvaluator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExperimentEvaluator.swift; sourceTree = "<group>"; };
-		E42FABF8992E46F36B6D2579D4D064DD /* MultimediaTrackInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MultimediaTrackInfo.swift; sourceTree = "<group>"; };
+		E1ACA01BC924CAAB1ABF2B368D002F4B /* ReadEditorialsManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReadEditorialsManager.swift; sourceTree = "<group>"; };
+		E1C401BE8AE9A7E768AD2A4DF3185DEF /* AbstractTracker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AbstractTracker.swift; sourceTree = "<group>"; };
+		E2A8525865067031221707E48C588D86 /* MarfeelSDK-iOS-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MarfeelSDK-iOS-Info.plist"; sourceTree = "<group>"; };
 		E575B687ABBEA99D544A8E068A7AE6BE /* ProgressViewWithLinearStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProgressViewWithLinearStyle.swift; path = Sources/ViewTypes/ProgressViewWithLinearStyle.swift; sourceTree = "<group>"; };
+		E62844F2BA0A19CB0D883A7642DD4391 /* Event.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		E7216B429FD3DA60E56EB2D2999F5475 /* LICENSE.md */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE.md; sourceTree = "<group>"; };
+		E8A700586C036C332E0BBEF43194ED15 /* MarfeelSDK-iOS-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MarfeelSDK-iOS-umbrella.h"; sourceTree = "<group>"; };
 		E8BC2FA90305C8800DF47AB4212A4B86 /* Pods-CompassSDK-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CompassSDK-dummy.m"; sourceTree = "<group>"; };
 		E973FB2557D332FBF501C4FAB83C6737 /* Pods-Playground-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Playground-frameworks.sh"; sourceTree = "<group>"; };
 		E9F57FD3CA787D6C2E0C6D08FD7AF5CB /* Weak.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Weak.swift; path = Sources/Weak.swift; sourceTree = "<group>"; };
-		EB6830C4C6FC106A23A9C7377DE780E3 /* MarfeelSDK-iOS-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MarfeelSDK-iOS-umbrella.h"; sourceTree = "<group>"; };
-		ECF7EE73693B52F2E094760D3EFD482D /* MarfeelSDK-iOS-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MarfeelSDK-iOS-dummy.m"; sourceTree = "<group>"; };
-		F1A01EAF300E0EFA2AC645AEA9848B84 /* CdpSegmentsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpSegmentsStore.swift; sourceTree = "<group>"; };
+		EAA75ED025FD77042B26FAC9B6BAC0FA /* PListStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PListStorage.swift; sourceTree = "<group>"; };
+		EC3F598CDAD1D8AAF47E7BAE394A1188 /* CdpApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpApiClient.swift; sourceTree = "<group>"; };
+		EDF6189F1E224A42E6161D4402E5A806 /* AppLifecycleNotifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLifecycleNotifier.swift; sourceTree = "<group>"; };
+		F0BC283440CDE79CC7D2BCA560207EEF /* MarfeelSDK-iOS.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = "MarfeelSDK-iOS.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		F1569C95F0CFE5FD374CE5C45303D377 /* FrequencyCapManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FrequencyCapManager.swift; sourceTree = "<group>"; };
 		F1F57EBA03356448691D94EDB142B131 /* Window.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Window.swift; path = Sources/ViewTypes/Window.swift; sourceTree = "<group>"; };
-		F22187DECBA31B03A61CD775C65C7923 /* Recirculation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Recirculation.swift; sourceTree = "<group>"; };
 		F663BB04B60BCDDE6F7282FA5C40F259 /* ToggleWithCheckboxStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ToggleWithCheckboxStyle.swift; path = Sources/ViewTypes/ToggleWithCheckboxStyle.swift; sourceTree = "<group>"; };
-		F78F8C4C8D51B323210C6FF1D01DB2B3 /* WholeModuleAugmenter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WholeModuleAugmenter.swift; sourceTree = "<group>"; };
-		FAA79DFF939DE521FC3BB596D2F69807 /* URLRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = URLRequest.swift; sourceTree = "<group>"; };
+		F7A94D81BB437559D03642409F0C1775 /* SegmentOwnership.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SegmentOwnership.swift; sourceTree = "<group>"; };
+		F7DE0DD28974AC8C8BC7A450A728442A /* CdpHash.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CdpHash.swift; sourceTree = "<group>"; };
+		FB18978860EDD6062D037AA328EDB10C /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
 		FC475B1D06A10173BDCF30B7BCAC8083 /* Pods-Playground.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Playground.modulemap"; sourceTree = "<group>"; };
-		FEE6160662F66051B57034194AF5FC9D /* MarfeelSDK-iOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "MarfeelSDK-iOS.release.xcconfig"; sourceTree = "<group>"; };
+		FDB9C1F30A8AFEDB319C8B00562AB852 /* NewsletterApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NewsletterApiClient.swift; sourceTree = "<group>"; };
 		FF9602F44DBCCEA796BD45F0679A6663 /* TabViewWithPageStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TabViewWithPageStyle.swift; path = Sources/ViewTypes/TabViewWithPageStyle.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -374,18 +380,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2E95A54B72E189CAF224166EE3674D19 /* Frameworks */ = {
+		4B25791DED4BD96AEE274A1B970CCD85 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				59379A878C052AFA798F59E1C2CAE047 /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		901C0948BABCE5215F7540EF56E7FF91 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				587332D19B562EE5F54AD93BDB35584E /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -413,6 +412,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E672836FB02F2CEB02B8048FF3B6CE0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -432,80 +438,55 @@
 			path = "Target Support Files/Pods-CompassSDK-CompassSDKTests";
 			sourceTree = "<group>";
 		};
-		0FFDC5225036B266BCC3639DA66D1B91 /* Storage */ = {
+		1E60B8CBB325178BBD7BA759A1CDE242 /* Newsletter */ = {
 			isa = PBXGroup;
 			children = (
-				2FAF7E27C2ACB6CC54BCD504396F66F8 /* CompassStorage.swift */,
-				A51CA56A7307A218E100A6714F0DE925 /* PListStorage.swift */,
+				FDB9C1F30A8AFEDB319C8B00562AB852 /* NewsletterApiClient.swift */,
+				684095A00021A7F67EB0AC8F0CA3A12F /* NewsletterModels.swift */,
+				5A330FB3CF01703DBFD1BE77B6186964 /* Newsletters.swift */,
+			);
+			name = Newsletter;
+			path = CompassSDK/Newsletter;
+			sourceTree = "<group>";
+		};
+		3F0D0ED614E78913DFF857C1447734A6 /* RFV */ = {
+			isa = PBXGroup;
+			children = (
+				9E4DC113AABDCAC9EA374D0C73D931BB /* GetRFV.swift */,
+				6C81F8D32CF51B60B54E000B3E5ADD98 /* Rfv.swift */,
+			);
+			name = RFV;
+			path = CompassSDK/RFV;
+			sourceTree = "<group>";
+		};
+		41D0D45F1A6ED11775FCF946CBA95465 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				963F159B61952ED30132FDC1FB550066 /* CompassStorage.swift */,
+				EAA75ED025FD77042B26FAC9B6BAC0FA /* PListStorage.swift */,
 			);
 			name = Storage;
 			path = CompassSDK/Storage;
 			sourceTree = "<group>";
 		};
-		1D9EBB63B83A6CB2247CDF23FD8CFB03 /* Models */ = {
+		41DFF9E8EBBCE5F3E61D217125DCAF59 /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
-				198EAFD6C23E196B31CCC2C9BCBE6E79 /* CdpConsentModels.swift */,
-				23C849EFFA84D066A506A8B1B2D562D9 /* CdpModels.swift */,
-				125B736D446433274D6C75D1E2F7BEF1 /* MeterState.swift */,
+				2A8C8624BE3DB8FD7259BF848CEEAB11 /* Bundle.swift */,
+				18F2841786D53F4E4CDA6F371AFBB5ED /* Codable.swift */,
+				B2F79AEE50BA47183630890E1B5DA761 /* Date.swift */,
+				9E86C846DB427014AB2A4DF6051D0CBE /* URLRequest.swift */,
 			);
-			name = Models;
-			path = Models;
+			name = Extensions;
+			path = CompassSDK/Extensions;
 			sourceTree = "<group>";
 		};
-		2750AC97432DAB6A9C7A5823C8802070 /* Development Pods */ = {
+		5579A73A2992FA57F58478A107286255 /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
-				8CAD5E504FC62C941414E2FCD6E0D0B4 /* MarfeelSDK-iOS */,
+				B0AD7B9AA5F760012F088588732CDB03 /* MarfeelSDK-iOS */,
 			);
 			name = "Development Pods";
-			sourceTree = "<group>";
-		};
-		27808EC1F76D72191D988DA96E7FC7CE /* Experiences */ = {
-			isa = PBXGroup;
-			children = (
-				D1CC4346156ACF39A47DA5A63E707C0C /* ContentResolver.swift */,
-				DC8F954E01BD229631E399B96AEFDE69 /* Experiences.swift */,
-				0ACA8C9B1E5E8C693B4DA7E708C28B18 /* ExperiencesApiClient.swift */,
-				CCFFA71237A58BBC83F65932AE58C42C /* ExperiencesResponseParser.swift */,
-				E318A71AB65EDCB1F7B676CFFF9478E2 /* ExperimentEvaluator.swift */,
-				8AB2B39FDA8D4B070002D6C6FEAD0D1E /* ExperimentManager.swift */,
-				12C67FB5DF00C18DC5216643CCCDA602 /* FrequencyCapManager.swift */,
-				42E8D1D27276FCFB34217829FBCCB57F /* NetworkInfoProvider.swift */,
-				4E26BE67169825C76271218FCD14A4E8 /* ReadEditorialsManager.swift */,
-				F22187DECBA31B03A61CD775C65C7923 /* Recirculation.swift */,
-				110116892118767562FFE9789C60CD69 /* RecirculationApiClient.swift */,
-				F78F8C4C8D51B323210C6FF1D01DB2B3 /* WholeModuleAugmenter.swift */,
-				FE9EC1D189F77323FE624C71A96940B2 /* Models */,
-			);
-			name = Experiences;
-			path = CompassSDK/Experiences;
-			sourceTree = "<group>";
-		};
-		2F812B07B7724A61BDD2ADDD2F706224 /* Store */ = {
-			isa = PBXGroup;
-			children = (
-				31B43E0F7AE05E42AF5EAE05C1DBA43D /* CdpConsentMemoryStore.swift */,
-				4FC8CD9DDC3E6A448E6E4F035AC94B19 /* CdpMetersStore.swift */,
-				B2A6D23C1C2601CF549BD0FE605334FA /* CdpMirrorStore.swift */,
-				F1A01EAF300E0EFA2AC645AEA9848B84 /* CdpSegmentsStore.swift */,
-				5E6070952B8C18ED4ED547A936DD6D44 /* CdpServerPropertiesStore.swift */,
-				D2F649C39013BF9BC148B1BFE2D1F199 /* CdpServerSegmentsStore.swift */,
-			);
-			name = Store;
-			path = Store;
-			sourceTree = "<group>";
-		};
-		4FF40942BC233E53D4E2773324BBDC17 /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				3DBF196490610452BEFB14B89ECF671A /* CompassTracker.swift */,
-				53D6A1D1E581DD1287082F0E3CD0D8CA /* IngestTrackInfo.swift */,
-				1E65BACF748B99AF971500D32326069D /* TrackingConfig.swift */,
-				8173840700338C2E18E1582B136A2BD3 /* UserResetter.swift */,
-			);
-			name = Core;
-			path = Core;
 			sourceTree = "<group>";
 		};
 		5CDBB1F825A6C06976FC29936588853A /* Products */ = {
@@ -521,94 +502,85 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		5D94D67E2F7AAD3F8AC4E0BB329B6C7D /* RFV */ = {
+		628AAB14BF6350F3BCE11ECC53541BFE /* Tracker */ = {
 			isa = PBXGroup;
 			children = (
-				52D3FC4F1F55681E38336079CFCDF752 /* GetRFV.swift */,
-				071887B3196AFE86B2C9BAEAC7DB3409 /* Rfv.swift */,
-			);
-			name = RFV;
-			path = CompassSDK/RFV;
-			sourceTree = "<group>";
-		};
-		673938AFFEC82887A666DC1BCF23A6F9 /* Tracker */ = {
-			isa = PBXGroup;
-			children = (
-				274941A6F8FE9E52A9ED392F2EB984FA /* AbstractTracker.swift */,
-				8C07F9D5A33592352E1360F5FCC18846 /* TrackInfo.swift */,
-				4FF40942BC233E53D4E2773324BBDC17 /* Core */,
-				84A844FD39224E690EDC089A854B5CDE /* Multimedia */,
+				E1C401BE8AE9A7E768AD2A4DF3185DEF /* AbstractTracker.swift */,
+				49DDD7EB98A9EF49403340E5E02083BC /* TrackInfo.swift */,
+				CE26314D0E1E3FCF1EEF847BDA6B5AF2 /* Core */,
+				B848CADFF828936B2A1A01269A9013DD /* Multimedia */,
 			);
 			name = Tracker;
 			path = CompassSDK/Tracker;
 			sourceTree = "<group>";
 		};
-		73BB7D99B46328C082C3FC7395265B1B /* Communications */ = {
+		71DEE91E36A63D609570F7AF8F66FBCE /* Communications */ = {
 			isa = PBXGroup;
 			children = (
-				786E742C812B37FE56CC926EF3242AF8 /* ApiRouter.swift */,
+				B9737DC2B5775FCF4A9B1CFCBBB90C5E /* ApiRouter.swift */,
 			);
 			name = Communications;
 			path = CompassSDK/Communications;
 			sourceTree = "<group>";
 		};
-		7C6763E613349A5BF342798D692AD55C /* Pod */ = {
+		7396392136F4D74DCB1A981D1177B889 /* Lifecycle */ = {
 			isa = PBXGroup;
 			children = (
-				9143E73BDEE6252C406A4C43BDDDF2E3 /* LICENSE.md */,
-				B3C62659868116DCE9FF48C7E9636005 /* MarfeelSDK-iOS.podspec */,
-				5F001B186AB888E51AC4870B05257685 /* README.md */,
+				EDF6189F1E224A42E6161D4402E5A806 /* AppLifecycleNotifier.swift */,
 			);
-			name = Pod;
+			name = Lifecycle;
+			path = CompassSDK/Lifecycle;
 			sourceTree = "<group>";
 		};
-		80F4AEEF98C219550BAAA74C77621E8A /* Extensions */ = {
+		763AA06AC8A6952576CC18E1E85621E4 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				7EF580412B59D0F0A515F10FFD0F7CE2 /* Bundle.swift */,
-				D7956A9EBB0E3D796524D98E709A9161 /* Codable.swift */,
-				054F0987D581E8EA600E557C5B501890 /* Date.swift */,
-				FAA79DFF939DE521FC3BB596D2F69807 /* URLRequest.swift */,
+				41639548C1F599E1D9459B47FD6CBBFD /* MarfeelSDK-iOS.modulemap */,
+				37FC1923752F90094C39299096EB0F23 /* MarfeelSDK-iOS-dummy.m */,
+				E2A8525865067031221707E48C588D86 /* MarfeelSDK-iOS-Info.plist */,
+				81325D42BAB658A6A4262484C16890E5 /* MarfeelSDK-iOS-prefix.pch */,
+				E8A700586C036C332E0BBEF43194ED15 /* MarfeelSDK-iOS-umbrella.h */,
+				525277F8595E92FB4FCB81531577693A /* MarfeelSDK-iOS.debug.xcconfig */,
+				ADDEDC3C92057C4FB655FC561DC2578C /* MarfeelSDK-iOS.release.xcconfig */,
+				DB47F91CD8716BF73E9D4A4346577440 /* ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist */,
 			);
-			name = Extensions;
-			path = CompassSDK/Extensions;
+			name = "Support Files";
+			path = "Pods/Target Support Files/MarfeelSDK-iOS";
 			sourceTree = "<group>";
 		};
-		84A844FD39224E690EDC089A854B5CDE /* Multimedia */ = {
+		787CD87D55147377F34D0F8E47209E86 /* Experiences */ = {
 			isa = PBXGroup;
 			children = (
-				8AF42443221BF4FCB52A6FB5E983597F /* CompassTrackerMultimedia.swift */,
-				2B9CCCA65689D3F80C49934140F5FC9C /* Event.swift */,
-				26886681BEF2D70F25C2C8E30D253FB9 /* MultimediaItem.swift */,
-				66E86892B1B7C9AAD6606F48C372DA2E /* MultimediaMetadata.swift */,
-				E42FABF8992E46F36B6D2579D4D064DD /* MultimediaTrackInfo.swift */,
-				C7A1BE61265D698277D723D6FE46AC42 /* PlaybackInfo.swift */,
-				C06E2F3D84688F5138A11565DF090892 /* Type.swift */,
+				5E3B45B063C96171EC8142289CDF2254 /* ContentResolver.swift */,
+				BE85581F18BD86F788CEB159AD6A28AA /* Experiences.swift */,
+				ABAB42FBA12B6BBA15492493ED5D75B8 /* ExperiencesApiClient.swift */,
+				946C1A927A97DF486F3F33AD713389B5 /* ExperiencesResponseParser.swift */,
+				C7481F0598BE5AF525F71EDEA16CB6FD /* ExperimentEvaluator.swift */,
+				4D3A77D1E7CB55EF4A83325F6D602396 /* ExperimentManager.swift */,
+				F1569C95F0CFE5FD374CE5C45303D377 /* FrequencyCapManager.swift */,
+				48C98882A6E8FC75936D548F1FEE6456 /* NetworkInfoProvider.swift */,
+				E1ACA01BC924CAAB1ABF2B368D002F4B /* ReadEditorialsManager.swift */,
+				275B78B793DB5BEB3D0F096F0902FDC3 /* Recirculation.swift */,
+				54363D16E566D5C255676C9529D2FCCE /* RecirculationApiClient.swift */,
+				9322774A063ED59B62649B9A4FD3082D /* WholeModuleAugmenter.swift */,
+				BF5983F576C8E3DEB3756B592CF42494 /* Models */,
 			);
-			name = Multimedia;
-			path = Multimedia;
+			name = Experiences;
+			path = CompassSDK/Experiences;
 			sourceTree = "<group>";
 		};
-		8CAD5E504FC62C941414E2FCD6E0D0B4 /* MarfeelSDK-iOS */ = {
+		8DFF4DC02275A5807EEA0BB967062D39 /* Store */ = {
 			isa = PBXGroup;
 			children = (
-				3F7B41E79501D3179DC5EB96958FE4E3 /* CompassSDK.h */,
-				075FFB6222B2E8D4BE56BC19F7B94E52 /* PrivacyInfo.xcprivacy */,
-				0511103822EFDAE6EF3AF8DF71DC8983 /* SDKVersion.swift */,
-				CA077D87593667A5B4DBC3E696F43CF6 /* CDP */,
-				73BB7D99B46328C082C3FC7395265B1B /* Communications */,
-				27808EC1F76D72191D988DA96E7FC7CE /* Experiences */,
-				80F4AEEF98C219550BAAA74C77621E8A /* Extensions */,
-				CA6DD67CDAC73003735632C6645099A3 /* Lifecycle */,
-				7C6763E613349A5BF342798D692AD55C /* Pod */,
-				5D94D67E2F7AAD3F8AC4E0BB329B6C7D /* RFV */,
-				0FFDC5225036B266BCC3639DA66D1B91 /* Storage */,
-				9CEA97380AEC1A52905803EBA5BBA7E7 /* Support Files */,
-				B0A505897651E2477ADD869FE2EAA9B4 /* Tick */,
-				673938AFFEC82887A666DC1BCF23A6F9 /* Tracker */,
+				61D4C1628438AC2EC9A450752C9CDC30 /* CdpConsentMemoryStore.swift */,
+				4BAAA6B750FE3E5A56BE0BFBD3348CAE /* CdpMetersStore.swift */,
+				470F1F86B410C5022C263E61B975087A /* CdpMirrorStore.swift */,
+				81C08A68B801C538D0D788B7E38E6CCA /* CdpSegmentsStore.swift */,
+				72AC9552CF3C6E6C5631B7AE1DF3A8CE /* CdpServerPropertiesStore.swift */,
+				50C049A368A98A927F179EF4282AC62C /* CdpServerSegmentsStore.swift */,
 			);
-			name = "MarfeelSDK-iOS";
-			path = ..;
+			name = Store;
+			path = Store;
 			sourceTree = "<group>";
 		};
 		94329B4A26BE84EDE4EA7EF726D74456 /* Pods-CompassSDK */ = {
@@ -627,67 +599,110 @@
 			path = "Target Support Files/Pods-CompassSDK";
 			sourceTree = "<group>";
 		};
-		9CEA97380AEC1A52905803EBA5BBA7E7 /* Support Files */ = {
+		9CD730D15A6F622261EAB6E1E5BA75A7 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				7A22729A3F3CD089EB56ABDF4DE6EDE8 /* MarfeelSDK-iOS.modulemap */,
-				ECF7EE73693B52F2E094760D3EFD482D /* MarfeelSDK-iOS-dummy.m */,
-				3FE57C61B12C62109B1CC800CCEB5177 /* MarfeelSDK-iOS-Info.plist */,
-				5E5FEB53E06B89D61BD27428E71295F1 /* MarfeelSDK-iOS-prefix.pch */,
-				EB6830C4C6FC106A23A9C7377DE780E3 /* MarfeelSDK-iOS-umbrella.h */,
-				AB8E27811676B095E445E3052F0E7E01 /* MarfeelSDK-iOS.debug.xcconfig */,
-				FEE6160662F66051B57034194AF5FC9D /* MarfeelSDK-iOS.release.xcconfig */,
-				BD2FFFF51CFCC92586B10EC18F83374C /* ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist */,
+				DBC30731C93B3CE919446AC373FB75B8 /* CdpConsentModels.swift */,
+				CE874A0D9B3484ACA2E69EE6EA09AB7B /* CdpModels.swift */,
+				D274093CE124C99B3A9A66FA7D9C5A2D /* MeterState.swift */,
 			);
-			name = "Support Files";
-			path = "Pods/Target Support Files/MarfeelSDK-iOS";
+			name = Models;
+			path = Models;
 			sourceTree = "<group>";
 		};
-		B0A505897651E2477ADD869FE2EAA9B4 /* Tick */ = {
+		B0AD7B9AA5F760012F088588732CDB03 /* MarfeelSDK-iOS */ = {
 			isa = PBXGroup;
 			children = (
-				D9241713F8DBDE44735AD752F516224E /* SendTik.swift */,
-				98CE69581507E63F30760AD487769B99 /* TikOperation.swift */,
-				7A94AA39153A9DFE71B9506AA4BBFFCD /* TikOperationFactory.swift */,
+				1E5E45BE6218C93E3F27D0738CDC874E /* CompassSDK.h */,
+				A26AE642C97336A102CB537F8F62BF5A /* PrivacyInfo.xcprivacy */,
+				BABF5BDDBFFB00DB363B192C96298123 /* SDKVersion.swift */,
+				CA6DCBBA02443BC2B0D95C0E33C0D8AA /* CDP */,
+				71DEE91E36A63D609570F7AF8F66FBCE /* Communications */,
+				787CD87D55147377F34D0F8E47209E86 /* Experiences */,
+				41DFF9E8EBBCE5F3E61D217125DCAF59 /* Extensions */,
+				7396392136F4D74DCB1A981D1177B889 /* Lifecycle */,
+				1E60B8CBB325178BBD7BA759A1CDE242 /* Newsletter */,
+				E8321C3DD169FAE3B84220C77247CBF9 /* Pod */,
+				3F0D0ED614E78913DFF857C1447734A6 /* RFV */,
+				41D0D45F1A6ED11775FCF946CBA95465 /* Storage */,
+				763AA06AC8A6952576CC18E1E85621E4 /* Support Files */,
+				F14087793A5D3118C12878E2554881FB /* Tick */,
+				628AAB14BF6350F3BCE11ECC53541BFE /* Tracker */,
 			);
-			name = Tick;
-			path = CompassSDK/Tick;
+			name = "MarfeelSDK-iOS";
+			path = ..;
 			sourceTree = "<group>";
 		};
-		CA077D87593667A5B4DBC3E696F43CF6 /* CDP */ = {
+		B848CADFF828936B2A1A01269A9013DD /* Multimedia */ = {
 			isa = PBXGroup;
 			children = (
-				6D352ABCD643EDFF93DFF53DBA0EE9DC /* Cdp.swift */,
-				88CCC6B73DC2429531CCC84F35516707 /* CdpApiClient.swift */,
-				3223AFDFDC6FE0F60CCBB39BF2646C52 /* CdpConstants.swift */,
-				18B7C5BA2FCA847F1B61F6443DF724FA /* CdpDates.swift */,
-				28BE11FF01C1D6CF90ACF26B57798D1D /* CdpHash.swift */,
-				90449AFCDEFEB2D9F2C06E942C2B8BCA /* CdpIdentityTypes.swift */,
-				0C6B7D2EDF77126AA0B92ED7D1A5BEB9 /* CdpManager.swift */,
-				2F079A6AA41D215CFB5D04E29C0D397B /* MeteredCounter.swift */,
-				B25EC3DB6CDE0A3F4FC5AD826CFAF456 /* SegmentOwnership.swift */,
-				6699ED777AA16C78714C00B8DE87E1FC /* UserDataMerger.swift */,
-				1D9EBB63B83A6CB2247CDF23FD8CFB03 /* Models */,
-				2F812B07B7724A61BDD2ADDD2F706224 /* Store */,
+				6F0D7F75F6D6DB6F6B1E41F2A20C4761 /* CompassTrackerMultimedia.swift */,
+				E62844F2BA0A19CB0D883A7642DD4391 /* Event.swift */,
+				80FB91A9A504171D5CEC40E6845CF3F7 /* MultimediaItem.swift */,
+				686701963F89C072A9172B67C51BAFD7 /* MultimediaMetadata.swift */,
+				58272F004FF031F27CCB0CEE0ED17B18 /* MultimediaTrackInfo.swift */,
+				D27EA273A8437E66636871BF942FC7D4 /* PlaybackInfo.swift */,
+				BA3B9F4F9A85DF5A03E69F49EA70A42E /* Type.swift */,
+			);
+			name = Multimedia;
+			path = Multimedia;
+			sourceTree = "<group>";
+		};
+		BF5983F576C8E3DEB3756B592CF42494 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CFB9964713B4E08AF3A1F6E3BAF523ED /* Experience.swift */,
+				60BF9DF3B6B6B70D5C5CE2FDDCE74D7B /* ExperienceContentType.swift */,
+				C9A87ED0F49F26E3723CD555996F72C6 /* ExperienceFamily.swift */,
+				ABE31E9AEF6A33DD007704DF19AC9096 /* ExperienceFilter.swift */,
+				6D02614749628C8BC047D2B5011D286C /* ExperienceFilterOperator.swift */,
+				2E805011EE17370B5A5575209C99C240 /* ExperienceSelector.swift */,
+				07C5D12E96673D92B574B73F3A9CD604 /* ExperienceType.swift */,
+				CC9F82C6F8BFDB3C5464A093CF27D9E8 /* Experimentation.swift */,
+				9548FF13EAABF6B300F9AB2C3B0FF9F5 /* RecirculationLink.swift */,
+				87864DE761C76E226572F35B67E3D3EE /* RecirculationModule.swift */,
+			);
+			name = Models;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CA6DCBBA02443BC2B0D95C0E33C0D8AA /* CDP */ = {
+			isa = PBXGroup;
+			children = (
+				90659E024A76FC3EAC048B1661D5C514 /* Cdp.swift */,
+				EC3F598CDAD1D8AAF47E7BAE394A1188 /* CdpApiClient.swift */,
+				158E9E520E35BB237AFC51CF210340F3 /* CdpConstants.swift */,
+				B96566730FE8F6D2D856AC111B0E1F59 /* CdpDates.swift */,
+				F7DE0DD28974AC8C8BC7A450A728442A /* CdpHash.swift */,
+				46EBBC545120BDA7D90EDDDA1BE7B2B3 /* CdpIdentityTypes.swift */,
+				B6BB313ADF996B5CE17C2EFF83FAC534 /* CdpManager.swift */,
+				74D2B6F3C603B0751CAE4C33298F63A6 /* MeteredCounter.swift */,
+				F7A94D81BB437559D03642409F0C1775 /* SegmentOwnership.swift */,
+				93012B45552215D719AA90B5A43A1455 /* UserDataMerger.swift */,
+				9CD730D15A6F622261EAB6E1E5BA75A7 /* Models */,
+				8DFF4DC02275A5807EEA0BB967062D39 /* Store */,
 			);
 			name = CDP;
 			path = CompassSDK/CDP;
 			sourceTree = "<group>";
 		};
-		CA6DD67CDAC73003735632C6645099A3 /* Lifecycle */ = {
+		CE26314D0E1E3FCF1EEF847BDA6B5AF2 /* Core */ = {
 			isa = PBXGroup;
 			children = (
-				AD455F0B687FC48B491C9FB26064D51D /* AppLifecycleNotifier.swift */,
+				78DB8C83F99C281576141A6A460BB082 /* CompassTracker.swift */,
+				A5D141691D032BC315FD187824D1176D /* IngestTrackInfo.swift */,
+				A06B14E9F652C4C7C810E831C8A56296 /* TrackingConfig.swift */,
+				80EB926F5A04CA2B1288CDEB7BA04163 /* UserResetter.swift */,
 			);
-			name = Lifecycle;
-			path = CompassSDK/Lifecycle;
+			name = Core;
+			path = Core;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				2750AC97432DAB6A9C7A5823C8802070 /* Development Pods */,
+				5579A73A2992FA57F58478A107286255 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
 				F83BBFFC3C75646B4D655C5CBE35194A /* Pods */,
 				5CDBB1F825A6C06976FC29936588853A /* Products */,
@@ -813,6 +828,16 @@
 			path = SwiftUIIntrospect;
 			sourceTree = "<group>";
 		};
+		E8321C3DD169FAE3B84220C77247CBF9 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				E7216B429FD3DA60E56EB2D2999F5475 /* LICENSE.md */,
+				F0BC283440CDE79CC7D2BCA560207EEF /* MarfeelSDK-iOS.podspec */,
+				FB18978860EDD6062D037AA328EDB10C /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
 		EB6043F3497740C0F29AB6B98BE3C6A7 /* Targets Support Files */ = {
 			isa = PBXGroup;
 			children = (
@@ -823,30 +848,23 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
+		F14087793A5D3118C12878E2554881FB /* Tick */ = {
+			isa = PBXGroup;
+			children = (
+				AD721E473C01156B676800029F4CEA4D /* SendTik.swift */,
+				CBCC516F65005713FE1207548961C724 /* TikOperation.swift */,
+				977EB8A3A8E22ADE591E1E4FE5B20239 /* TikOperationFactory.swift */,
+			);
+			name = Tick;
+			path = CompassSDK/Tick;
+			sourceTree = "<group>";
+		};
 		F83BBFFC3C75646B4D655C5CBE35194A /* Pods */ = {
 			isa = PBXGroup;
 			children = (
 				E633A21C394145D138D5C95F0921C5E5 /* SwiftUIIntrospect */,
 			);
 			name = Pods;
-			sourceTree = "<group>";
-		};
-		FE9EC1D189F77323FE624C71A96940B2 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				184C68E1D828C1117524D0CAFEBA3F6C /* Experience.swift */,
-				C222DE176AB788B8D5E56712A64BDE79 /* ExperienceContentType.swift */,
-				17B3A93C6A25FD01237D4C0CAB172920 /* ExperienceFamily.swift */,
-				2F15645015EA79079C66643ABFBB00EC /* ExperienceFilter.swift */,
-				694D42380F913C25065BD94DAFA4E0EB /* ExperienceFilterOperator.swift */,
-				1CC527F634FE5696D80317ABD30F3B85 /* ExperienceSelector.swift */,
-				D7C022F446DB452D614DEE7489143610 /* ExperienceType.swift */,
-				8A07B52061B2B80184A42CF8987049F5 /* Experimentation.swift */,
-				08660F11D3510F73D37218F11D321020 /* RecirculationLink.swift */,
-				2FFA20BFA43DBE5E6BDCF4C991486115 /* RecirculationModule.swift */,
-			);
-			name = Models;
-			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -860,12 +878,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		6574B12EEEB8A796695E1CB7F777E0F0 /* Headers */ = {
+		6F7133996118D2E57A4BBE894581A2C9 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A02D031DA1DD932C4F3830937A60D5F0 /* CompassSDK.h in Headers */,
-				D2AC6DB29E34D0FCDD3C01D5E8B63ACC /* MarfeelSDK-iOS-umbrella.h in Headers */,
+				E098DEDD1E164089C8EF874E2457D7AA /* CompassSDK.h in Headers */,
+				45A56E7D104310BDF6150068594FF0B6 /* MarfeelSDK-iOS-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -898,17 +916,17 @@
 /* Begin PBXNativeTarget section */
 		061ED9BA07A1C062E749CDD1A32C45D4 /* MarfeelSDK-iOS */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA00DB1BB2AE008300DD29073490891C /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS" */;
+			buildConfigurationList = A5CC6231029F31F696238157161BE920 /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS" */;
 			buildPhases = (
-				6574B12EEEB8A796695E1CB7F777E0F0 /* Headers */,
-				AB2157C95E2FA182CACEC422E2ECF7AA /* Sources */,
-				2E95A54B72E189CAF224166EE3674D19 /* Frameworks */,
-				47666A1DA54D61BAF1DA25AC6401C3A0 /* Resources */,
+				6F7133996118D2E57A4BBE894581A2C9 /* Headers */,
+				5D06320FF2F7EE4EF2016D878841B8F7 /* Sources */,
+				4B25791DED4BD96AEE274A1B970CCD85 /* Frameworks */,
+				37CC81A88DEF25D9D0C2FA86548EFFC4 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				6511D1DE7995B845BE97EEF338AA01B7 /* PBXTargetDependency */,
+				1C9093E38BEC233A0823C08A1D4F7021 /* PBXTargetDependency */,
 			);
 			name = "MarfeelSDK-iOS";
 			productName = MarfeelSDK_iOS;
@@ -917,11 +935,11 @@
 		};
 		4BD68C28178D97A4DD85F9AE89868514 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5F59F8BC41E5FD81981053B171C04196 /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS-marfeelsdk_apple_privacy" */;
+			buildConfigurationList = 21D750A68AE6145CF8A317391B2B56A6 /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS-marfeelsdk_apple_privacy" */;
 			buildPhases = (
-				9717B0357FA6D1D6ECC2356E6C8089D4 /* Sources */,
-				901C0948BABCE5215F7540EF56E7FF91 /* Frameworks */,
-				95B159036EDC4721161E3CD993C5951C /* Resources */,
+				365EDC5B232C2F4B60D19C5006762185 /* Sources */,
+				E672836FB02F2CEB02B8048FF3B6CE0E /* Frameworks */,
+				75B7C3569E2C9C6ACF45D9346BCC011C /* Resources */,
 			);
 			buildRules = (
 			);
@@ -980,8 +998,8 @@
 			buildRules = (
 			);
 			dependencies = (
-				1E4DCD8D23C86D942BD8AAC551648777 /* PBXTargetDependency */,
-				2ED82A2DCB022C233833DD92F1B6F0F3 /* PBXTargetDependency */,
+				C92526906A7E4C4F48190C022FD82E63 /* PBXTargetDependency */,
+				1D4E2782CB64DB9D2BAC9620B18642C5 /* PBXTargetDependency */,
 			);
 			name = "Pods-Playground";
 			productName = Pods_Playground;
@@ -1048,11 +1066,19 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		47666A1DA54D61BAF1DA25AC6401C3A0 /* Resources */ = {
+		37CC81A88DEF25D9D0C2FA86548EFFC4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2DD997A66543658C67519333C549CC35 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy in Resources */,
+				75BD182235C211941B7EFF982191796C /* MarfeelSDK-iOS-marfeelsdk_apple_privacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75B7C3569E2C9C6ACF45D9346BCC011C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEB1AB527C03EDA23D5553194C5D98EB /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1070,14 +1096,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		95B159036EDC4721161E3CD993C5951C /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C01428C7454E5214FA6BC62F7F7CA43E /* PrivacyInfo.xcprivacy in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		AD4AEC6B97A78F7A70DE20882BEA4009 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1088,86 +1106,89 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		9717B0357FA6D1D6ECC2356E6C8089D4 /* Sources */ = {
+		365EDC5B232C2F4B60D19C5006762185 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AB2157C95E2FA182CACEC422E2ECF7AA /* Sources */ = {
+		5D06320FF2F7EE4EF2016D878841B8F7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BD5DEB6C38EE2FEFB7C8D6852680671F /* AbstractTracker.swift in Sources */,
-				9C2523903D45125F34B1DFBE8B5E4474 /* ApiRouter.swift in Sources */,
-				9C9AA9F6BDC221FE0D5717D12ADD60E6 /* AppLifecycleNotifier.swift in Sources */,
-				4258C876849290F3E4BD0AC9FE4E22EF /* Bundle.swift in Sources */,
-				A4DC82CAC1BCF74028129BAD2F0EA5A0 /* Cdp.swift in Sources */,
-				65666EF61825629BA629D1FFC758A355 /* CdpApiClient.swift in Sources */,
-				1BC52D7E8102F9A0034C3D64A6CA41B6 /* CdpConsentMemoryStore.swift in Sources */,
-				3E742BC4E6BB4A01B727049DE6C0012B /* CdpConsentModels.swift in Sources */,
-				AA35F3B44016C45BD3F3E425B09025DF /* CdpConstants.swift in Sources */,
-				BFA343FA42112B43C9E9196564802B3A /* CdpDates.swift in Sources */,
-				8D676905A2DD14096434F362C06E83B2 /* CdpHash.swift in Sources */,
-				24AF8ED89DF725A4700B11D656BF8A73 /* CdpIdentityTypes.swift in Sources */,
-				B173D4EAC0E97CA6DB2166EB53D43F04 /* CdpManager.swift in Sources */,
-				ADB7C77E6546AF78CBA2A5CF91B02B98 /* CdpMetersStore.swift in Sources */,
-				06F9CAEA7F6168E14014F61780053967 /* CdpMirrorStore.swift in Sources */,
-				86A66015D893DAF070911034DE6274F6 /* CdpModels.swift in Sources */,
-				4F97779579DD4B4BEC76F7F9F90FF743 /* CdpSegmentsStore.swift in Sources */,
-				1E4272C37FB59A42B0F29E907DB73634 /* CdpServerPropertiesStore.swift in Sources */,
-				E386119D66B6F5F13863442161104C8C /* CdpServerSegmentsStore.swift in Sources */,
-				1D3CECCB3EBD01890D5175308D1C9FA1 /* Codable.swift in Sources */,
-				91D0FD883E4930FCA185E3B4D8DF9B43 /* CompassStorage.swift in Sources */,
-				CA7459211386D30A2968A6237CEB683F /* CompassTracker.swift in Sources */,
-				ED2DC878223A350CDB8BFCCBEB7063AD /* CompassTrackerMultimedia.swift in Sources */,
-				003268AB5A5E3F4E351494C533490B40 /* ContentResolver.swift in Sources */,
-				8B1208C2A3F765B7C2A12FDE1AAC4A41 /* Date.swift in Sources */,
-				BB5CA80EEFC7DBF72ED0CE7F6F174A8D /* Event.swift in Sources */,
-				F8C6F9B2A3C61AA1F3F0B6BEDA0A9CD2 /* Experience.swift in Sources */,
-				CF2C0B442D4CB896C7588D73BED1E964 /* ExperienceContentType.swift in Sources */,
-				D1E9CCBAC253693F2864247549D7878E /* ExperienceFamily.swift in Sources */,
-				8E6C64C730B46130F541E84C9AEDE251 /* ExperienceFilter.swift in Sources */,
-				30B09923EA53AFF23F9A0046E6DDED8D /* ExperienceFilterOperator.swift in Sources */,
-				0161BC39058872BD107B8393CEBA92BE /* Experiences.swift in Sources */,
-				FECE7B80A4705A59817ECB247C5BBE42 /* ExperiencesApiClient.swift in Sources */,
-				7324E2889C676969F6835BC97BFCC0BD /* ExperienceSelector.swift in Sources */,
-				66388768EE6C6EA47A864E37DA559668 /* ExperiencesResponseParser.swift in Sources */,
-				E1A3686C96AA5053779041285B2CC7BA /* ExperienceType.swift in Sources */,
-				D223C43184A2E922072586A2B6CB6801 /* Experimentation.swift in Sources */,
-				4BA5094BC9B91D57196844ACEF977E9F /* ExperimentEvaluator.swift in Sources */,
-				898A510D201401EA503E5386EE11AA0A /* ExperimentManager.swift in Sources */,
-				D2CE5212EECA01F44C97E25C46E3A6AA /* FrequencyCapManager.swift in Sources */,
-				250DC7B31BBE02DB46E9751566B28AAE /* GetRFV.swift in Sources */,
-				B445EEC37AAA2028C009367B2AB5FABD /* IngestTrackInfo.swift in Sources */,
-				27E1F3CBF3AFA7B0B0FAE7653E1653C9 /* MarfeelSDK-iOS-dummy.m in Sources */,
-				FB0D55BA42CD216E479AF767D363C35F /* MeteredCounter.swift in Sources */,
-				0C4E35B695ADC223501FB0A1C0E53BBF /* MeterState.swift in Sources */,
-				7E7EBAC768374E6A865DF9F13CD6C313 /* MultimediaItem.swift in Sources */,
-				69CE9CDB4D8B34CE0291BD8425E213B2 /* MultimediaMetadata.swift in Sources */,
-				EBC9BA2E483D70E1148DD214D825BDA5 /* MultimediaTrackInfo.swift in Sources */,
-				656836E3444155F63E4F79B8F09CDE7A /* NetworkInfoProvider.swift in Sources */,
-				B874F080E5FC71676C05D2A87263336C /* PlaybackInfo.swift in Sources */,
-				2758D680F3C7A01BD542286AC5D9307D /* PListStorage.swift in Sources */,
-				DDE680523BDBC30F592AB1E860BA7813 /* ReadEditorialsManager.swift in Sources */,
-				4EAB3410E7D51015A22AC2B6D01E1FF7 /* Recirculation.swift in Sources */,
-				3165F0591C9BFFFD37603FFCDE0F66E8 /* RecirculationApiClient.swift in Sources */,
-				A8C35FD164C595D095D0232AD1FFA72A /* RecirculationLink.swift in Sources */,
-				522400BEDCDE842D594AAF551C1283F7 /* RecirculationModule.swift in Sources */,
-				D160F99EA6FA510135B759FF6B8DCE04 /* Rfv.swift in Sources */,
-				FFDB249C5945DE894A093DD147AD51EA /* SDKVersion.swift in Sources */,
-				BBA52D2A29E770181D5B30BB8C2DC7FA /* SegmentOwnership.swift in Sources */,
-				06FD4CF7D32278DEAEA55CEBE656F048 /* SendTik.swift in Sources */,
-				03D4A2CEB677A332A4C23888B9AEE71C /* TikOperation.swift in Sources */,
-				CA2D833D9637D46B4231BE705D9DAF54 /* TikOperationFactory.swift in Sources */,
-				120781954773C42350467F576BEE740C /* TrackInfo.swift in Sources */,
-				49AF6FA1CB4B63FC52E8C4553ADAAC83 /* TrackingConfig.swift in Sources */,
-				4C49D00F2112FC6632ECFD2B4E49DE3E /* Type.swift in Sources */,
-				79777540F57FF863FF9080E026DE25A1 /* URLRequest.swift in Sources */,
-				B705409E4498A947465BF35874295122 /* UserDataMerger.swift in Sources */,
-				417FCA80CE9F1A0E3515B52D69A703FC /* UserResetter.swift in Sources */,
-				9541F9CDBC2030E16E78CABC5CC31960 /* WholeModuleAugmenter.swift in Sources */,
+				C826924F8A6D297E4AE2DA3A17CC76D6 /* AbstractTracker.swift in Sources */,
+				7577E74D1A8120CA4C13795301C5C681 /* ApiRouter.swift in Sources */,
+				7185030417EAA60B96ACE4ADA051E09A /* AppLifecycleNotifier.swift in Sources */,
+				AF9BAC2F05B08BF390CBA0A1F5D5C1A6 /* Bundle.swift in Sources */,
+				869399CEC70EBF510D9E1BBA9B22AFDE /* Cdp.swift in Sources */,
+				4936697E89FA9FD318FFD838003996C4 /* CdpApiClient.swift in Sources */,
+				454DB3CB01441345E838B757A7CB3EED /* CdpConsentMemoryStore.swift in Sources */,
+				6E0E83A91847C93702437DC4A7148F9D /* CdpConsentModels.swift in Sources */,
+				A3D1AECE75ECF90496430DCB3C31D63D /* CdpConstants.swift in Sources */,
+				03B34DDF33B9B32EECC18881A05D764F /* CdpDates.swift in Sources */,
+				87E368DF8CD8F641C4F8C3D859FD6BC3 /* CdpHash.swift in Sources */,
+				CF182B83EEB66C796839431DC96C0F54 /* CdpIdentityTypes.swift in Sources */,
+				209C87062DD0949BAF2F2EC5C99D11B8 /* CdpManager.swift in Sources */,
+				043D444B231422B38CC38C7BFEC1311E /* CdpMetersStore.swift in Sources */,
+				981A4264610BF0A5DB2B651B3714FFE0 /* CdpMirrorStore.swift in Sources */,
+				EFDD6254A57D05240A0EAE7E86DC09F0 /* CdpModels.swift in Sources */,
+				CDE3F102A355AED1CE45B166B214D12B /* CdpSegmentsStore.swift in Sources */,
+				A9E8DE7C8898CF23D0005760435E7D00 /* CdpServerPropertiesStore.swift in Sources */,
+				56E53534575BE63C3D15F89AFE493707 /* CdpServerSegmentsStore.swift in Sources */,
+				0834272A89B082A037E965057DBDDDBE /* Codable.swift in Sources */,
+				8648801E174C0EBAE672C9F4CF78E1B9 /* CompassStorage.swift in Sources */,
+				B1798F2E7E7538EE89E8A12710C04F51 /* CompassTracker.swift in Sources */,
+				4F592EC6DA90AFFD2A85127C5EDE2812 /* CompassTrackerMultimedia.swift in Sources */,
+				447362FC87DEE12D2D0A4430AF45F636 /* ContentResolver.swift in Sources */,
+				B9DF5DFA7A5E51BD9D67C2B7ADAA539E /* Date.swift in Sources */,
+				D318CA60C5C664F26370963CB4F3D7AA /* Event.swift in Sources */,
+				CB8F9684AC8FB0B1C65B576067FED1CE /* Experience.swift in Sources */,
+				B3024B41F2C7515063ECC69E3796A2FB /* ExperienceContentType.swift in Sources */,
+				9784AB867409E80ED245F5C1DFDEB34A /* ExperienceFamily.swift in Sources */,
+				0D9375F2B23746A3C732C3F0CA957D42 /* ExperienceFilter.swift in Sources */,
+				4D07A2D6FDAFB705F345178CEEE50560 /* ExperienceFilterOperator.swift in Sources */,
+				4ABB17007048D0018A5A37312D2E68A8 /* Experiences.swift in Sources */,
+				241BB6AE52D23344154F817AB2952D15 /* ExperiencesApiClient.swift in Sources */,
+				CBE5310BB94F73B2EB8623DC1123CC27 /* ExperienceSelector.swift in Sources */,
+				F847916B3A29C78F206567A35C6B1C86 /* ExperiencesResponseParser.swift in Sources */,
+				33D4E7A3688158D12D5E1DB1332714DD /* ExperienceType.swift in Sources */,
+				B9144DACE0447FB59285BE8F2CE66614 /* Experimentation.swift in Sources */,
+				16FE7FE3EE8375C012638B1BCF4A4C4A /* ExperimentEvaluator.swift in Sources */,
+				94C3272BFC3C9E7BE3F91868098DE446 /* ExperimentManager.swift in Sources */,
+				F44E1F41A6718FBDFBC38F247C9C7604 /* FrequencyCapManager.swift in Sources */,
+				27F862813AE16DBDB7A78F3D81DD9E75 /* GetRFV.swift in Sources */,
+				86BD0BD543782D454D137D9ADCDD1FD7 /* IngestTrackInfo.swift in Sources */,
+				A933D30782A35E6DC19B2770ECCCE48A /* MarfeelSDK-iOS-dummy.m in Sources */,
+				F230211B436BCCA8B4549E89572C3E96 /* MeteredCounter.swift in Sources */,
+				B4961E293D96202BE8DB93114A40ED06 /* MeterState.swift in Sources */,
+				0CC4C7ACB09A452EABC52806671A3FCA /* MultimediaItem.swift in Sources */,
+				DC349BB202ADBC2650164B6F1278067A /* MultimediaMetadata.swift in Sources */,
+				77520A93A132503BFAFFF305353A97DD /* MultimediaTrackInfo.swift in Sources */,
+				4D1A2F9DC2B6A0FB05502EA60E5BD8E3 /* NetworkInfoProvider.swift in Sources */,
+				514A0A3C04292E5EB5945E99ACDF69C8 /* NewsletterApiClient.swift in Sources */,
+				07358640D6EF535075C86ADB94819446 /* NewsletterModels.swift in Sources */,
+				AECA3D364BAA13B2290909BF273E3FF7 /* Newsletters.swift in Sources */,
+				0A5BA0219EC38C4D008EBD90B344CA56 /* PlaybackInfo.swift in Sources */,
+				02541D4FDFE5C88867B080156522FF90 /* PListStorage.swift in Sources */,
+				36CC4F8D673CD09F100E643322ACD202 /* ReadEditorialsManager.swift in Sources */,
+				446871EFCAAFE18CDAC6E5405DD805B3 /* Recirculation.swift in Sources */,
+				F18DD5919FA7432C846FE33CD2352CBD /* RecirculationApiClient.swift in Sources */,
+				CE66C177A53E91FDFC905D69296FE30D /* RecirculationLink.swift in Sources */,
+				E22485C72EBAFD65B21525B5D8BDBB1E /* RecirculationModule.swift in Sources */,
+				E70747DF58177CDBE41E7658EEC90DE4 /* Rfv.swift in Sources */,
+				42CE0BC0CD5513307F24BB974D159816 /* SDKVersion.swift in Sources */,
+				AB0D2DA3670409D83FD5A287E49842E0 /* SegmentOwnership.swift in Sources */,
+				2C78390FB82E21DEFC7DC0E8DDDA5B58 /* SendTik.swift in Sources */,
+				F82718681450BE9DE37908988FD7BE61 /* TikOperation.swift in Sources */,
+				48CD51F0AA7317AC1598D3777C2C14A1 /* TikOperationFactory.swift in Sources */,
+				B714321D2C38A684C1BA63B96FC9689C /* TrackInfo.swift in Sources */,
+				ECEE0210B1C789593C06E05C5276429C /* TrackingConfig.swift in Sources */,
+				5CF340CEB16BC3D38998D31BBAF9087F /* Type.swift in Sources */,
+				E22F47698550525120C91F5DC268CDE7 /* URLRequest.swift in Sources */,
+				59D19AC7E2817EA6084E63CFE8A311EC /* UserDataMerger.swift in Sources */,
+				39AEF35AC872DFB95F7380B3021D9F9E /* UserResetter.swift in Sources */,
+				199E04963F433BA1374C8904E1617B92 /* WholeModuleAugmenter.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1267,23 +1288,23 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		1E4DCD8D23C86D942BD8AAC551648777 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "MarfeelSDK-iOS";
-			target = 061ED9BA07A1C062E749CDD1A32C45D4 /* MarfeelSDK-iOS */;
-			targetProxy = FDBE4E438DFACCCB4A94CBCC9F281F7D /* PBXContainerItemProxy */;
-		};
-		2ED82A2DCB022C233833DD92F1B6F0F3 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = SwiftUIIntrospect;
-			target = FF94F6BC609DB21F0194205C23064AFC /* SwiftUIIntrospect */;
-			targetProxy = F97933964207C19434BADC52CA9BBACF /* PBXContainerItemProxy */;
-		};
-		6511D1DE7995B845BE97EEF338AA01B7 /* PBXTargetDependency */ = {
+		1C9093E38BEC233A0823C08A1D4F7021 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "MarfeelSDK-iOS-marfeelsdk_apple_privacy";
 			target = 4BD68C28178D97A4DD85F9AE89868514 /* MarfeelSDK-iOS-marfeelsdk_apple_privacy */;
-			targetProxy = 1DB72E55F3B4F982BB0D37216E852073 /* PBXContainerItemProxy */;
+			targetProxy = 8206D3E8788E3AA709C431D7AE0ECB32 /* PBXContainerItemProxy */;
+		};
+		1D4E2782CB64DB9D2BAC9620B18642C5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SwiftUIIntrospect;
+			target = FF94F6BC609DB21F0194205C23064AFC /* SwiftUIIntrospect */;
+			targetProxy = 2BF21375519B1928B5981AF43A6FEC72 /* PBXContainerItemProxy */;
+		};
+		C92526906A7E4C4F48190C022FD82E63 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "MarfeelSDK-iOS";
+			target = 061ED9BA07A1C062E749CDD1A32C45D4 /* MarfeelSDK-iOS */;
+			targetProxy = 48562308FC980120E5ACC6D336B894F6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -1446,6 +1467,45 @@
 			};
 			name = Debug;
 		};
+		5E3EB1D9D45EACCF2C1E31441F93F26B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 525277F8595E92FB4FCB81531577693A /* MarfeelSDK-iOS.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS.modulemap";
+				PRODUCT_MODULE_NAME = MarfeelSDK_iOS;
+				PRODUCT_NAME = MarfeelSDK_iOS;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
 		6D569A2069273A347F9D68F3C861C6EF /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 5D76D5F95984629A2228EEE2B4D6675A /* Pods-CompassSDK.debug.xcconfig */;
@@ -1484,85 +1544,6 @@
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
-		};
-		6DEB0BC865CD0B80F6AE9735AD8CFA47 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = AB8E27811676B095E445E3052F0E7E01 /* MarfeelSDK-iOS.debug.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS.modulemap";
-				PRODUCT_MODULE_NAME = MarfeelSDK_iOS;
-				PRODUCT_NAME = MarfeelSDK_iOS;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		7B803057641359C5026AC23D5169A86B /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = FEE6160662F66051B57034194AF5FC9D /* MarfeelSDK-iOS.release.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS.modulemap";
-				PRODUCT_MODULE_NAME = MarfeelSDK_iOS;
-				PRODUCT_NAME = MarfeelSDK_iOS;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
 		};
 		903A0004D3E6651EFD5D2E16214D101B /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -1665,23 +1646,6 @@
 			};
 			name = Debug;
 		};
-		B1896B2870DE972881B49C6722895A07 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = FEE6160662F66051B57034194AF5FC9D /* MarfeelSDK-iOS.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MarfeelSDK-iOS";
-				IBSC_MODULE = MarfeelSDK_iOS;
-				INFOPLIST_FILE = "Target Support Files/MarfeelSDK-iOS/ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
-				PRODUCT_NAME = marfeelsdk_apple_privacy;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Release;
-		};
 		B4EFE046ACF8F37157F6E322C7FCFC28 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1748,6 +1712,46 @@
 			};
 			name = Debug;
 		};
+		C26FFCB0949D773A0B8E5717AC232BCA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ADDEDC3C92057C4FB655FC561DC2578C /* MarfeelSDK-iOS.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MarfeelSDK-iOS/MarfeelSDK-iOS.modulemap";
+				PRODUCT_MODULE_NAME = MarfeelSDK_iOS;
+				PRODUCT_NAME = MarfeelSDK_iOS;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 		D9259A693F1F2A62167D4FED2CDF8E5B /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 27B074E68C4C5B1DB50F12EDEF0B45C3 /* Pods-Playground.release.xcconfig */;
@@ -1788,9 +1792,9 @@
 			};
 			name = Release;
 		};
-		F96EEBECD885250438B8C75741F90041 /* Debug */ = {
+		E899DC4A0BEB7A7670FA393F1A6A9D70 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AB8E27811676B095E445E3052F0E7E01 /* MarfeelSDK-iOS.debug.xcconfig */;
+			baseConfigurationReference = 525277F8595E92FB4FCB81531577693A /* MarfeelSDK-iOS.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGNING_ALLOWED = NO;
 				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MarfeelSDK-iOS";
@@ -1804,6 +1808,23 @@
 				WRAPPER_EXTENSION = bundle;
 			};
 			name = Debug;
+		};
+		FBF14EBE9A3F5752B57858A1A9F84061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ADDEDC3C92057C4FB655FC561DC2578C /* MarfeelSDK-iOS.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MarfeelSDK-iOS";
+				IBSC_MODULE = MarfeelSDK_iOS;
+				INFOPLIST_FILE = "Target Support Files/MarfeelSDK-iOS/ResourceBundle-marfeelsdk_apple_privacy-MarfeelSDK-iOS-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_NAME = marfeelsdk_apple_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
 		};
 		FED0265FD520E261AB1EC07D804F2F45 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -1848,6 +1869,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		21D750A68AE6145CF8A317391B2B56A6 /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS-marfeelsdk_apple_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E899DC4A0BEB7A7670FA393F1A6A9D70 /* Debug */,
+				FBF14EBE9A3F5752B57858A1A9F84061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		40EF8D86B04705D646E401799114502A /* Build configuration list for PBXNativeTarget "Pods-CompassSDK-CompassSDKTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1862,15 +1892,6 @@
 			buildConfigurations = (
 				B4EFE046ACF8F37157F6E322C7FCFC28 /* Debug */,
 				903A0004D3E6651EFD5D2E16214D101B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		5F59F8BC41E5FD81981053B171C04196 /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS-marfeelsdk_apple_privacy" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				F96EEBECD885250438B8C75741F90041 /* Debug */,
-				B1896B2870DE972881B49C6722895A07 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1902,11 +1923,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00DB1BB2AE008300DD29073490891C /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS" */ = {
+		A5CC6231029F31F696238157161BE920 /* Build configuration list for PBXNativeTarget "MarfeelSDK-iOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6DEB0BC865CD0B80F6AE9735AD8CFA47 /* Debug */,
-				7B803057641359C5026AC23D5169A86B /* Release */,
+				5E3EB1D9D45EACCF2C1E31441F93F26B /* Debug */,
+				C26FFCB0949D773A0B8E5717AC232BCA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
