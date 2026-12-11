@@ -14,7 +14,7 @@ internal class ExperimentManager {
     private let removeUserVar: (_ name: String) -> Void
     private let queue = DispatchQueue(label: "com.marfeel.experiments", attributes: .concurrent)
 
-    /// User-var groups the reader is out of, as of the last response.
+    /// User-var and cookie groups the reader is out of, as of the last response.
     private var outOfTestGroups: Set<String> = []
 
     init(
@@ -47,6 +47,12 @@ internal class ExperimentManager {
     /// read on every fetch so the reader follows its current value (no hash, no weights,
     /// no kept assignment). A missing or unmapped value without a fallback variant takes the
     /// reader out of the test: no assignment, no user var, nothing served from the group.
+    ///
+    /// A group with `source: COOKIE` always takes the reader out of the test, with or
+    /// without a fallback variant and whatever its weights: the web SDK reads a site cookie,
+    /// and a native app has no site cookie. An assignment stored earlier for the group is
+    /// cleared and its user var is removed. The group stays out of the test instead of being
+    /// ignored, because a group missing from the response serves every experience.
     func handleExperimentGroups(_ groups: [String: Any]?) {
         guard let groups = groups else { return }
         let userId = currentUserId()
@@ -58,8 +64,16 @@ internal class ExperimentManager {
             var dropped: Set<String> = []
 
             for (groupId, groupValue) in groups {
-                guard let groupObj = groupValue as? [String: Any],
-                      let rawVariants = groupObj["variants"] as? [[String: Any]] else { continue }
+                guard let groupObj = groupValue as? [String: Any] else { continue }
+
+                // Before the variants check: a cookie group without variants is out of the
+                // test too. Skipping it would serve every member of the group.
+                if CookieGroup.isCookie(groupObj) {
+                    dropped.insert(groupId)
+                    continue
+                }
+
+                guard let rawVariants = groupObj["variants"] as? [[String: Any]] else { continue }
 
                 if UserVarGroup.isUserVar(groupObj) {
                     if let variantId = UserVarGroup.resolveVariant(groupObj, userVars: userVars) {
@@ -199,8 +213,8 @@ internal class ExperimentManager {
 }
 
 /// A test group whose variant comes from a user var the client sets, instead of our hash
-/// (web SDK: croupier `experiments/userVar.ts`). The only reader of the `source`,
-/// `userVarKey`, `userVarMapping` and `fallbackVariantId` fields of a group.
+/// (web SDK: croupier `experiments/userVar.ts`). The only reader of the `userVarKey`,
+/// `userVarMapping` and `fallbackVariantId` fields of a group. `CookieGroup` reads only `source`.
 internal enum UserVarGroup {
     private static let sourceUserVar = "USER_VAR"
 
@@ -222,5 +236,18 @@ internal enum UserVarGroup {
 
         let variants = group["variants"] as? [[String: Any]] ?? []
         return variants.contains { $0["id"] as? String == variantId } ? variantId : nil
+    }
+}
+
+/// A test group whose variant comes from a site cookie (croupier `source: COOKIE`, fields
+/// `cookieName`, `cookieMapping` and `fallbackVariantId`). On the web the SDK reads the
+/// cookie. A native app has no site cookie, so the app reader is always out of the test:
+/// no assignment, no `mrfExperiment_<groupId>` user var, nothing served from the group.
+/// The fallback variant does not apply either.
+internal enum CookieGroup {
+    private static let sourceCookie = "COOKIE"
+
+    static func isCookie(_ group: [String: Any]) -> Bool {
+        return group["source"] as? String == sourceCookie
     }
 }
