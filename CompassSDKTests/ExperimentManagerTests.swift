@@ -75,8 +75,8 @@ class ExperimentManagerTests: XCTestCase {
         return groups
     }
 
-    private func withCookieGroup(_ change: (inout [String: Any]) -> Void, fallback: String? = nil) -> [String: Any] {
-        var groups = makeCookieGroups(fallback: fallback)
+    private func withCookieGroup(_ change: (inout [String: Any]) -> Void) -> [String: Any] {
+        var groups = makeCookieGroups()
         var group = groups["testGroup"] as! [String: Any]
         change(&group)
         groups["testGroup"] = group

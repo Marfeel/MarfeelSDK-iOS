@@ -214,7 +214,7 @@ internal class ExperimentManager {
 
 /// A test group whose variant comes from a user var the client sets, instead of our hash
 /// (web SDK: croupier `experiments/userVar.ts`). The only reader of the `userVarKey`,
-/// `userVarMapping` and `fallbackVariantId` fields of a group (see also `CookieGroup`).
+/// `userVarMapping` and `fallbackVariantId` fields of a group. `CookieGroup` reads only `source`.
 internal enum UserVarGroup {
     private static let sourceUserVar = "USER_VAR"
 
