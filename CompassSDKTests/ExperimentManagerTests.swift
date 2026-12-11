@@ -63,6 +63,26 @@ class ExperimentManagerTests: XCTestCase {
         return ["testGroup": group]
     }
 
+    /// A `testGroup` assigned by the `plan` cookie on the web, with 50/50 weights.
+    private func makeCookieGroups(fallback: String? = nil) -> [String: Any] {
+        var groups = makeExperimentGroups()
+        var group = groups["testGroup"] as! [String: Any]
+        group["source"] = "COOKIE"
+        group["cookieName"] = "plan"
+        group["cookieMapping"] = [["value": "premium", "variantId": "variant_a"]]
+        if let fallback = fallback { group["fallbackVariantId"] = fallback }
+        groups["testGroup"] = group
+        return groups
+    }
+
+    private func withCookieGroup(_ change: (inout [String: Any]) -> Void, fallback: String? = nil) -> [String: Any] {
+        var groups = makeCookieGroups(fallback: fallback)
+        var group = groups["testGroup"] as! [String: Any]
+        change(&group)
+        groups["testGroup"] = group
+        return groups
+    }
+
     private func testGroupExperiences() -> [Experience] {
         return [
             makeExperience(id: "exp_a", experiment: testGroup("variant_a"), selector: "#a"),
@@ -558,5 +578,99 @@ class ExperimentManagerTests: XCTestCase {
         manager.setAssignment(groupId: "testGroup", variantId: "variant_a")
 
         XCTAssertEqual(2, manager.evaluate(testGroupExperiences()).count)
+    }
+
+    // MARK: - Cookie groups
+
+    func testCookieGroupWithoutFallbackLeavesReaderOutOfTest() {
+        let manager = makeManager(userId: mixedUid)
+
+        manager.handleExperimentGroups(makeCookieGroups())
+
+        XCTAssertTrue(manager.getAssignments().isEmpty)
+        XCTAssertTrue(manager.getTargetingEntries().isEmpty)
+        XCTAssertTrue(userVarWrites.isEmpty)
+        XCTAssertTrue(manager.evaluate(testGroupExperiences()).isEmpty)
+    }
+
+    func testCookieGroupWithFallbackStillLeavesReaderOutOfTest() {
+        let manager = makeManager(userId: mixedUid)
+
+        manager.handleExperimentGroups(makeCookieGroups(fallback: "variant_b"))
+
+        XCTAssertTrue(manager.getAssignments().isEmpty)
+        XCTAssertTrue(userVarWrites.isEmpty)
+        XCTAssertTrue(manager.evaluate(testGroupExperiences()).isEmpty)
+    }
+
+    func testCookieGroupDoesNotTakeUserVarPath() {
+        let manager = makeManager(userId: mixedUid)
+        userVars["plan"] = "premium"
+        let groups = withCookieGroup { group in
+            group["userVarKey"] = "plan"
+            group["userVarMapping"] = [["value": "premium", "variantId": "variant_a"]]
+        }
+
+        manager.handleExperimentGroups(groups)
+
+        XCTAssertTrue(manager.getAssignments().isEmpty)
+        XCTAssertTrue(userVarWrites.isEmpty)
+    }
+
+    func testCookieGroupIsNotSplitByWeight() {
+        let manager = makeManager(userId: nil, random: failingRandom())
+
+        manager.handleExperimentGroups(makeCookieGroups())
+
+        XCTAssertNil(manager.getAssignments()["testGroup"])
+        XCTAssertTrue(manager.evaluate(testGroupExperiences()).isEmpty)
+    }
+
+    func testCookieGroupWithVariantsWithoutWeightLeavesReaderOutOfTest() {
+        let manager = makeManager(userId: mixedUid)
+        let groups = withCookieGroup { group in
+            group["variants"] = [["id": "variant_a", "name": "variant_a"], ["id": "variant_b", "name": "variant_b"]]
+        }
+
+        manager.handleExperimentGroups(groups)
+
+        XCTAssertTrue(manager.getAssignments().isEmpty)
+        XCTAssertTrue(manager.evaluate(testGroupExperiences()).isEmpty)
+    }
+
+    func testCookieGroupWithoutVariantsLeavesReaderOutOfTest() {
+        let manager = makeManager(userId: mixedUid)
+        let missing = withCookieGroup { $0["variants"] = nil }
+        let null = withCookieGroup { $0["variants"] = NSNull() }
+
+        for groups in [missing, null] {
+            manager.handleExperimentGroups(groups)
+
+            XCTAssertTrue(manager.getAssignments().isEmpty)
+            XCTAssertTrue(manager.evaluate(testGroupExperiences()).isEmpty)
+        }
+    }
+
+    func testCookieGroupClearsStoredAssignmentAndItsUserVar() {
+        let manager = makeManager(userId: mixedUid)
+        manager.handleExperimentGroups(makeExperimentGroups())
+        XCTAssertNotNil(manager.getAssignments()["testGroup"])
+        XCTAssertNotNil(userVars["mrfExperiment_testGroup"])
+
+        manager.handleExperimentGroups(makeCookieGroups(fallback: "variant_a"))
+
+        XCTAssertTrue(manager.getAssignments().isEmpty)
+        XCTAssertNil(userVars["mrfExperiment_testGroup"])
+        XCTAssertEqual(["mrfExperiment_testGroup"], userVarRemovals)
+    }
+
+    func testCookieGroupDoesNotTakeOtherGroupsOutOfTest() {
+        let manager = makeManager(userId: mixedUid)
+        var groups = makeCookieGroups()
+        groups["otherGroup"] = makeExperimentGroups()["testGroup"]
+
+        manager.handleExperimentGroups(groups)
+
+        XCTAssertEqual(["otherGroup"], Set(manager.getAssignments().keys))
     }
 }
