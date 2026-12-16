@@ -177,7 +177,10 @@ public extension CompassTracking {
 }
 
 public class CompassTracker: Tracker {
-    public static let shared: CompassTracker = CompassTracker()
+    public static let shared: CompassTracker = CompassTracker(
+        featuresClient: SdkFeaturesApiClient(),
+        featuresStore: SdkFeaturesStore()
+    )
 
     private let config: TrackingConfig
     private let storage: CompassStorage
@@ -188,27 +191,83 @@ public class CompassTracker: Tracker {
     /// `CompassTracker.shared`); tests inject one whose host is the tracker under test.
     /// Optional, not implicitly unwrapped: outside tests it is nil, and every read must go through `cdpFacade`.
     private var cdp: CdpTracker?
-    
+    /// The site's settings for the SDK. Both nil in a tracker that is not `shared`: it then asks
+    /// for nothing and uses only what `initialize` got.
+    private let featuresClient: SdkFeaturesApiClient?
+    private let featuresStore: SdkFeaturesStore?
+    /// Makes "is an attempt due" and "record the attempt" one step, so two refreshes never run at once.
+    private let featuresLock = NSLock()
+
     private var accountId: Int? {
         get {
             config.accountId
         }
     }
     
-    public static func initialize(accountId: Int, pageTechnology: Int? = nil, endpoint: String? = nil, enableCdp: Bool = false) {
-        let tracker = CompassTracker.shared
+    /// Starts the SDK for a site. The CDP is on when the site has it: the SDK asks for the site's
+    /// setting in the background, keeps the answer on the device and uses it from then on.
+    public static func initialize(accountId: Int, pageTechnology: Int? = nil, endpoint: String? = nil) {
+        shared.start(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint, enableCdp: false)
+    }
 
-        tracker.config.override(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint)
-        tracker.config.cdpEnabled = enableCdp
-        tracker.setDataFromConfig()
+    /// `enableCdp` is only the starting value, used until the site's setting is known. After that
+    /// the site's setting decides, whatever is passed here.
+    @available(*, deprecated, message: "The site's setting now decides if the CDP is on. Use initialize(accountId:pageTechnology:endpoint:); enableCdp is only the starting value until that setting is known.")
+    public static func initialize(accountId: Int, pageTechnology: Int? = nil, endpoint: String? = nil, enableCdp: Bool) {
+        shared.start(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint, enableCdp: enableCdp)
+    }
 
-        if enableCdp {
-            tracker.cdpFacade.start()
+    func start(accountId: Int, pageTechnology: Int?, endpoint: String?, enableCdp: Bool) {
+        // The site's last known setting wins over the argument, at any age.
+        let cdpInUse = featuresStore?.read(accountId) ?? enableCdp
+
+        config.override(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint)
+        config.cdpEnabled = cdpInUse
+        setDataFromConfig()
+
+        if cdpInUse {
+            cdpFacade.start()
             // `setSiteUserId` does not link while the CDP is disabled, so a login set before `initialize` is linked here.
-            tracker.cdpFacade.relinkSiteUserId(tracker.trackInfo.siteUserId)
+            cdpFacade.relinkSiteUserId(trackInfo.siteUserId)
+        }
+
+        refreshFeaturesIfDue()
+    }
+
+    /// Asks for the site's settings when the last attempt is missing or old. The attempt is
+    /// recorded before the request, so a failing endpoint is not asked again until it is old.
+    /// Never blocks: the answer is handled on a background queue. A failure changes nothing.
+    private func refreshFeaturesIfDue() {
+        guard let client = featuresClient, let store = featuresStore, let accountId = accountId else { return }
+
+        featuresLock.lock()
+        let due = !store.isFresh(accountId)
+        if due { store.markAttempt(accountId) }
+        featuresLock.unlock()
+
+        guard due else { return }
+
+        client.fetch(siteId: accountId) { [weak self] features in
+            guard let features = features else { return }
+            store.save(accountId, hasCdp: features.hasCdp)
+
+            // Only a turn-on applies in a running session. A turn-off waits for the next start.
+            guard features.hasCdp else { return }
+            DispatchQueue.main.async { self?.enableCdpNow(accountId: accountId) }
         }
     }
-    
+
+    /// Turns the CDP on in a running session, as a start with the CDP enabled does.
+    /// Runs on the main queue, where `initialize` and the foreground hook normally run.
+    private func enableCdpNow(accountId: Int) {
+        // The answer is for the account that asked: drop it when the SDK moved to another one.
+        guard self.accountId == accountId, !config.cdpEnabled else { return }
+
+        config.cdpEnabled = true
+        cdpFacade.start()
+        cdpFacade.relinkSiteUserId(trackInfo.siteUserId)
+    }
+
     private func setDataFromConfig() {
         trackInfo.accountId = self.accountId
         trackInfo.pageType = self.pageTechnology
@@ -235,8 +294,12 @@ public class CompassTracker: Tracker {
         tikOperationFactory: TikOperationFactory = TickOperationProvider(),
         getRFV: GetRFVUseCase = GetRFV(),
         lifecycleNotifier: AppLifecycleNotifierUseCase = AppLifecycleNotifier(),
-        cdpProvider: ((CdpHost) -> CdpTracker)? = nil
+        cdpProvider: ((CdpHost) -> CdpTracker)? = nil,
+        featuresClient: SdkFeaturesApiClient? = nil,
+        featuresStore: SdkFeaturesStore? = nil
     ) {
+        self.featuresClient = featuresClient
+        self.featuresStore = featuresStore
         self.config = config
         self.storage = storage
         self.tikOperationFactory = tikOperationFactory
@@ -922,8 +985,9 @@ private extension CompassTracker {
                 cdpFacade.start()
                 cdpFacade.relinkSiteUserId(trackInfo.siteUserId)
             }
+            refreshFeaturesIfDue()
         }
-        
+
         self.lifecyleNotifier.listen(onForeground: onAppActive, onBackground: onAppInactive)
     }
 }

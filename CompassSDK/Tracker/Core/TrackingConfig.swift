@@ -13,7 +13,21 @@ public class TrackingConfig {
     var fallbackEndpoint: URL?
     var fallbackEndpointWindow: Double?
     var pageTechnology: Int?
-    var cdpEnabled: Bool = false
+    /// Read from several queues and written after `initialize` too, so it is behind a lock.
+    var cdpEnabled: Bool {
+        get {
+            cdpEnabledLock.lock()
+            defer { cdpEnabledLock.unlock() }
+            return _cdpEnabled
+        }
+        set {
+            cdpEnabledLock.lock()
+            _cdpEnabled = newValue
+            cdpEnabledLock.unlock()
+        }
+    }
+    private var _cdpEnabled = false
+    private let cdpEnabledLock = NSLock()
     let version = "0.1"
 
     public static let shared: TrackingConfig = TrackingConfig()
