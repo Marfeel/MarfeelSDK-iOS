@@ -1,5 +1,5 @@
 PODS:
-  - MarfeelSDK-iOS (2.20.1)
+  - MarfeelSDK-iOS (2.21.0)
   - SwiftUIIntrospect (1.2.0)
 
 DEPENDENCIES:
@@ -15,7 +15,7 @@ EXTERNAL SOURCES:
     :path: "."
 
 SPEC CHECKSUMS:
-  MarfeelSDK-iOS: 8bb5336f18021f4b955fd6bf56f92e08027704f0
+  MarfeelSDK-iOS: ad1d513753befd09e0f67b76fc6426486bb6803f
   SwiftUIIntrospect: 35fbc9ae46c869ae7290afdecf6f70c2b8c86b13
 
 PODFILE CHECKSUM: dd12014aead98fb99af9b7de2cd1b29da084b104
