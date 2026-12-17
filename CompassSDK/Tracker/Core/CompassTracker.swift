@@ -219,7 +219,15 @@ public class CompassTracker: Tracker {
 
     func start(accountId: Int, pageTechnology: Int?, endpoint: String?, enableCdp: Bool) {
         // The site's last known setting wins over the argument, at any age.
-        let cdpInUse = featuresStore?.read(accountId) ?? enableCdp
+        let stored = featuresStore?.read(accountId)
+        // A repeated start for the same account never turns the CDP off in a running session:
+        // a stored "off" applies from the next app start.
+        let alreadyOn = config.cdpEnabled && config.accountId == accountId
+        let cdpInUse = alreadyOn || (stored ?? enableCdp)
+
+        if enableCdp && !cdpInUse {
+            print("[Compass] The CDP is off: the setting of the site turned it off, although enableCdp was true.")
+        }
 
         config.override(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint)
         config.cdpEnabled = cdpInUse

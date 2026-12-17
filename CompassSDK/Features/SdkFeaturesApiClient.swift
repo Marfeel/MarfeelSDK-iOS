@@ -18,7 +18,7 @@ internal struct SdkFeatures: Equatable {
     let hasCdp: Bool
 }
 
-internal final class SdkFeaturesApiClient {
+internal class SdkFeaturesApiClient {
     private let session: URLSession
     private let baseUrl: () -> URL?
     private let timeout: TimeInterval
@@ -77,6 +77,8 @@ internal final class SdkFeaturesApiClient {
         request.httpMethod = "GET"
         request.timeoutInterval = timeout
         request.httpShouldHandleCookies = false
+        // No HTTP cache: the store decides how often the endpoint is asked.
+        request.cachePolicy = .reloadIgnoringLocalCacheData
         request.addValue(userAgent, forHTTPHeaderField: "User-Agent")
 
         return request

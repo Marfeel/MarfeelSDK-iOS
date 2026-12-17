@@ -48,6 +48,12 @@ final class MockCdpApi: CdpApiClient {
         super.init(session: .shared, baseUrl: URL(string: "https://unused.invalid"))
     }
 
+    /// Reads recorded calls while other queues may still record.
+    func locked<T>(_ read: (MockCdpApi) -> T) -> T {
+        lock.lock(); defer { lock.unlock() }
+        return read(self)
+    }
+
     private func next<T>(_ list: inout [T], fallback: T) -> T {
         lock.lock(); defer { lock.unlock() }
         return list.isEmpty ? fallback : list.removeFirst()
