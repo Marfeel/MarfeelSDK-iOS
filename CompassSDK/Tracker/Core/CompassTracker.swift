@@ -192,7 +192,7 @@ public class CompassTracker: Tracker {
     /// Optional, not implicitly unwrapped: outside tests it is nil, and every read must go through `cdpFacade`.
     private var cdp: CdpTracker?
     /// The site's settings for the SDK. Both nil in a tracker that is not `shared`: it then asks
-    /// for nothing and uses only what `initialize` got.
+    /// for nothing and `start` leaves the CDP off.
     private let featuresClient: SdkFeaturesApiClient?
     private let featuresStore: SdkFeaturesStore?
     /// Makes "is an attempt due" and "record the attempt" one step, so two refreshes never run at once.
@@ -206,28 +206,18 @@ public class CompassTracker: Tracker {
     
     /// Starts the SDK for a site. The CDP is on when the site has it: the SDK asks for the site's
     /// setting in the background, keeps the answer on the device and uses it from then on.
+    /// The CDP is off while the device has no answer for the site.
     public static func initialize(accountId: Int, pageTechnology: Int? = nil, endpoint: String? = nil) {
-        shared.start(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint, enableCdp: false)
+        shared.start(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint)
     }
 
-    /// `enableCdp` is only the starting value, used until the site's setting is known. After that
-    /// the site's setting decides, whatever is passed here.
-    @available(*, deprecated, message: "The site's setting now decides if the CDP is on. Use initialize(accountId:pageTechnology:endpoint:); enableCdp is only the starting value until that setting is known.")
-    public static func initialize(accountId: Int, pageTechnology: Int? = nil, endpoint: String? = nil, enableCdp: Bool) {
-        shared.start(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint, enableCdp: enableCdp)
-    }
-
-    func start(accountId: Int, pageTechnology: Int?, endpoint: String?, enableCdp: Bool) {
-        // The site's last known setting wins over the argument, at any age.
+    func start(accountId: Int, pageTechnology: Int?, endpoint: String?) {
+        // The site's last known setting decides, at any age. Without one the CDP is off.
         let stored = featuresStore?.read(accountId)
         // A repeated start for the same account never turns the CDP off in a running session:
         // a stored "off" applies from the next app start.
         let alreadyOn = config.cdpEnabled && config.accountId == accountId
-        let cdpInUse = alreadyOn || (stored ?? enableCdp)
-
-        if enableCdp && !cdpInUse {
-            print("[Compass] The CDP is off: the setting of the site turned it off, although enableCdp was true.")
-        }
+        let cdpInUse = alreadyOn || (stored ?? false)
 
         config.override(accountId: accountId, pageTechnology: pageTechnology, endpoint: endpoint)
         config.cdpEnabled = cdpInUse
@@ -261,13 +251,13 @@ public class CompassTracker: Tracker {
 
             // Only a turn-on applies in a running session. A turn-off waits for the next start.
             guard features.hasCdp else { return }
-            DispatchQueue.main.async { self?.enableCdpNow(accountId: accountId) }
+            DispatchQueue.main.async { self?.turnCdpOnNow(accountId: accountId) }
         }
     }
 
-    /// Turns the CDP on in a running session, as a start with the CDP enabled does.
+    /// Turns the CDP on in a running session, as a start for a site that has the CDP does.
     /// Runs on the main queue, where `initialize` and the foreground hook normally run.
-    private func enableCdpNow(accountId: Int) {
+    private func turnCdpOnNow(accountId: Int) {
         // The answer is for the account that asked: drop it when the SDK moved to another one.
         guard self.accountId == accountId, !config.cdpEnabled else { return }
 

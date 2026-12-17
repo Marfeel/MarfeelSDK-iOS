@@ -18,8 +18,7 @@ public protocol NewsletterTracking: AnyObject {
     ///
     /// Each one has a `state` only when Marfeel knows the reader: the CDP is on, the reader did
     /// not refuse consent, and a resolve ended (in this run or an earlier one). The site's setting
-    /// decides if the CDP is on; the deprecated `enableCdp` of `initialize` is only the starting
-    /// value until that setting is known. The call does not wait for the master id.
+    /// decides if the CDP is on. The call does not wait for the master id.
     func getNewsletters(completion: @escaping (Result<[Newsletter], NewsletterError>) -> Void)
 
     /// The HTML of the latest sent edition of a listed newsletter. Fails with status 404 when

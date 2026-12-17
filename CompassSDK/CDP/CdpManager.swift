@@ -19,8 +19,9 @@
 //   - `trackCdpConsent` / `getCdpConsent` / `hasCdpConsent` are **publisher** consents
 //     recorded in the CDP. They are gated only on the CDP being on, never on CMP.
 //
-//  "CDP on" is the site's setting once the SDK knows it. Until then it is the deprecated
-//  `enableCdp` argument of `initialize`. It can turn on in a running session, never off.
+//  "CDP on" is the site's setting, which the SDK reads from the server and keeps on the
+//  device. It is off while the device has no answer. It can turn on in a running session,
+//  never off.
 //
 
 import Foundation

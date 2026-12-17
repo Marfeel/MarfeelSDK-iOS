@@ -2,8 +2,8 @@
 //  CompassTrackerSdkFeaturesTests.swift
 //  CompassSDKTests
 //
-//  How the tracker decides if the CDP is on: the stored answer of the site at start, the
-//  argument of `initialize` without one, and the refresh at start and on each foreground.
+//  How the tracker decides if the CDP is on: the stored answer of the site at start, off
+//  without one, and the refresh at start and on each foreground.
 //  The tracker runs through `start`, over a real `SdkFeaturesStore` (a temporary suite and
 //  a clock that the test moves) and a features client whose answers the test gives.
 //
@@ -68,8 +68,17 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
         )
     }
 
-    private func start(_ accountId: Int = ACCOUNT_A, enableCdp: Bool = false) {
-        tracker.start(accountId: accountId, pageTechnology: nil, endpoint: nil, enableCdp: enableCdp)
+    private func start(_ accountId: Int = ACCOUNT_A) {
+        tracker.start(accountId: accountId, pageTechnology: nil, endpoint: nil)
+    }
+
+    /// Starts an account whose stored answer is `true`, and waits for the first resolve.
+    private func startWithTheCdpOn(_ accountId: Int = ACCOUNT_A) {
+        store.save(accountId, hasCdp: true)
+        let resolved = expectResolve()
+        start(accountId)
+        XCTAssertTrue(config.cdpEnabled)
+        wait(for: [resolved], timeout: 3)
     }
 
     /// Makes every identity resolve answer with a master id, and returns an expectation that
@@ -103,46 +112,46 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
 
     // MARK: - at start
 
-    func testAStoredTrueTurnsTheCdpOnAlthoughTheArgumentIsFalse() {
+    func testAStoredTrueTurnsTheCdpOnAtStart() {
         store.save(ACCOUNT_A, hasCdp: true)
         let resolved = expectResolve()
 
-        start(enableCdp: false)
+        start()
 
         XCTAssertTrue(config.cdpEnabled)
         wait(for: [resolved], timeout: 3)
     }
 
-    func testAStoredFalseKeepsTheCdpOffAlthoughTheArgumentIsTrue() {
+    func testAStoredTrueOfAnyAgeTurnsTheCdpOnAtStart() {
+        store.save(ACCOUNT_A, hasCdp: true)
+        now += 100 * SDK_FEATURES_TTL_MS
+
+        start()
+
+        XCTAssertTrue(config.cdpEnabled)
+    }
+
+    func testAStoredFalseKeepsTheCdpOff() {
         store.save(ACCOUNT_A, hasCdp: false)
 
-        start(enableCdp: true)
+        start()
         cdp.drainForTesting()
 
         XCTAssertFalse(config.cdpEnabled)
         XCTAssertEqual(resolveCount, 0)
     }
 
-    func testWithNothingStoredTheArgumentDecides() {
-        start(enableCdp: false)
+    func testWithNothingStoredTheCdpIsOff() {
+        start()
         XCTAssertFalse(config.cdpEnabled)
         cdp.drainForTesting()
         XCTAssertEqual(resolveCount, 0)
-    }
-
-    func testWithNothingStoredATrueArgumentTurnsTheCdpOn() {
-        let resolved = expectResolve()
-
-        start(enableCdp: true)
-
-        XCTAssertTrue(config.cdpEnabled)
-        wait(for: [resolved], timeout: 3)
     }
 
     func testTheStoredAnswerOfAnotherAccountIsNotUsed() {
         store.save(ACCOUNT_B, hasCdp: true)
 
-        start(ACCOUNT_A, enableCdp: false)
+        start(ACCOUNT_A)
 
         XCTAssertFalse(config.cdpEnabled)
     }
@@ -154,7 +163,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
         XCTAssertTrue(store.isFresh(ACCOUNT_A))
     }
 
-    func testATrackerWithoutAFeaturesClientUsesTheArgumentAndAsksNothing() {
+    func testATrackerWithoutAFeaturesClientKeepsTheCdpOffAndAsksNothing() {
         tracker.stopTracking()
         tracker = CompassTracker(
             config: config,
@@ -167,11 +176,13 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
                 return cdp
             }
         )
-        store.save(ACCOUNT_A, hasCdp: false)
+        store.save(ACCOUNT_A, hasCdp: true)
 
-        start(enableCdp: true)
+        start()
+        cdp.drainForTesting()
 
-        XCTAssertTrue(config.cdpEnabled)
+        XCTAssertFalse(config.cdpEnabled)
+        XCTAssertEqual(resolveCount, 0)
         XCTAssertEqual(client.siteIds, [])
     }
 
@@ -179,7 +190,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
 
     func testAnAnswerTrueIsSavedAndTurnsTheCdpOnWithResolveAndTheStoredLogin() {
         tracker.setSiteUserId("site-user-1")
-        start(enableCdp: false)
+        start()
         cdp.drainForTesting()
         XCTAssertFalse(config.cdpEnabled)
         XCTAssertEqual(resolveCount, 0)
@@ -197,9 +208,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     }
 
     func testAnAnswerFalseWhileTheCdpIsOnIsSavedAndTheCdpStaysOn() {
-        let resolved = expectResolve()
-        start(enableCdp: true)
-        wait(for: [resolved], timeout: 3)
+        startWithTheCdpOn()
 
         client.answer(0, hasCdp: false)
         drainMain()
@@ -209,7 +218,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     }
 
     func testAnAnswerFalseWhileTheCdpIsOffIsSavedAndTheCdpStaysOff() {
-        start(enableCdp: false)
+        start()
 
         client.answer(0, hasCdp: false)
         drainMain()
@@ -221,9 +230,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     }
 
     func testAnAnswerTrueWhileTheCdpIsOnDoesNotStartItAgain() {
-        let resolved = expectResolve()
-        start(enableCdp: true)
-        wait(for: [resolved], timeout: 3)
+        startWithTheCdpOn()
         cdp.manager.resolveAndWait(self)
         let resolvesBefore = resolveCount
 
@@ -237,7 +244,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     }
 
     func testAFailureSavesNothingAndChangesNothing() {
-        start(enableCdp: false)
+        start()
 
         client.answer(0, hasCdp: nil)
         drainMain()
@@ -246,13 +253,13 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
         XCTAssertFalse(config.cdpEnabled)
     }
 
-    func testAFailureKeepsTheCdpOnWhenTheArgumentTurnedItOn() {
-        start(enableCdp: true)
+    func testAFailureKeepsTheCdpOnWhenTheStoredAnswerTurnedItOn() {
+        startWithTheCdpOn()
 
         client.answer(0, hasCdp: nil)
         drainMain()
 
-        XCTAssertNil(store.read(ACCOUNT_A))
+        XCTAssertEqual(store.read(ACCOUNT_A), true)
         XCTAssertTrue(config.cdpEnabled)
     }
 
@@ -279,8 +286,8 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     }
 
     func testAnAnswerForAnAccountThatTheTrackerLeftIsSavedButNotApplied() {
-        start(ACCOUNT_A, enableCdp: false)
-        start(ACCOUNT_B, enableCdp: false)
+        start(ACCOUNT_A)
+        start(ACCOUNT_B)
         XCTAssertEqual(client.siteIds, [ACCOUNT_A, ACCOUNT_B])
 
         client.answer(0, hasCdp: true)
@@ -296,21 +303,28 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     // MARK: - a repeated start
 
     func testARepeatedStartForTheSameAccountKeepsTheCdpOnWhenTheStoredAnswerIsNowFalse() {
-        let resolved = expectResolve()
-        start(ACCOUNT_A, enableCdp: true)
-        wait(for: [resolved], timeout: 3)
+        startWithTheCdpOn(ACCOUNT_A)
         client.answer(0, hasCdp: false)
         XCTAssertEqual(store.read(ACCOUNT_A), false)
 
-        start(ACCOUNT_A, enableCdp: true)
+        start(ACCOUNT_A)
+
+        XCTAssertTrue(config.cdpEnabled)
+    }
+
+    func testARepeatedStartAfterAnAnswerTrueKeepsTheCdpOn() {
+        start(ACCOUNT_A)
+        client.answer(0, hasCdp: true)
+        drainMain()
         XCTAssertTrue(config.cdpEnabled)
 
-        start(ACCOUNT_A, enableCdp: false)
+        start(ACCOUNT_A)
+
         XCTAssertTrue(config.cdpEnabled)
     }
 
     func testAStoredFalseAppliesAtTheNextStartOfTheApp() {
-        start(ACCOUNT_A, enableCdp: true)
+        startWithTheCdpOn(ACCOUNT_A)
         client.answer(0, hasCdp: false)
         XCTAssertTrue(config.cdpEnabled)
 
@@ -318,26 +332,24 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
         tracker.stopTracking()
         config = TrackingConfig()
         tracker = makeTracker(client: client)
-        start(ACCOUNT_A, enableCdp: true)
+        start(ACCOUNT_A)
 
         XCTAssertFalse(config.cdpEnabled)
     }
 
     func testAStartForAnotherAccountUsesTheStoredAnswerOfThatAccount() {
         store.save(ACCOUNT_B, hasCdp: false)
-        start(ACCOUNT_A, enableCdp: true)
-        XCTAssertTrue(config.cdpEnabled)
+        startWithTheCdpOn(ACCOUNT_A)
 
-        start(ACCOUNT_B, enableCdp: true)
+        start(ACCOUNT_B)
 
         XCTAssertFalse(config.cdpEnabled)
     }
 
-    func testAStartForAnotherAccountWithNothingStoredUsesTheArgument() {
-        start(ACCOUNT_A, enableCdp: true)
-        XCTAssertTrue(config.cdpEnabled)
+    func testAStartForAnotherAccountWithNothingStoredTurnsTheCdpOff() {
+        startWithTheCdpOn(ACCOUNT_A)
 
-        start(ACCOUNT_B, enableCdp: false)
+        start(ACCOUNT_B)
 
         XCTAssertFalse(config.cdpEnabled)
     }
@@ -355,7 +367,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
     }
 
     func testAnAnswerTrueAfterAForegroundTurnsTheCdpOn() {
-        start(enableCdp: false)
+        start()
         client.answer(0, hasCdp: false)
         now += SDK_FEATURES_TTL_MS
         lifecycle.onForeground?()
@@ -387,7 +399,7 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
         ))
         let resolved = expectResolve()
 
-        start(enableCdp: false)
+        start()
         XCTAssertFalse(config.cdpEnabled)
 
         waitUntil("the CDP turns on") { self.config.cdpEnabled }
@@ -407,10 +419,10 @@ final class CompassTrackerSdkFeaturesTests: XCTestCase {
         realClient.onResult = { _ in answered.fulfill() }
         tracker = makeTracker(client: realClient)
 
-        start(enableCdp: false)
+        start()
         wait(for: [answered], timeout: 5)
         drainMain()
-        start(enableCdp: false)
+        start()
         lifecycle.onForeground?()
 
         XCTAssertNil(store.read(ACCOUNT_A))
