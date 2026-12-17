@@ -14,10 +14,14 @@
 //  signed-out master back.
 //
 //  Two unrelated "consents" live here — do not conflate them:
-//   - `hasConsent()` is the **CMP** gate (`enableCdp` flag + personalization consent).
+//   - `hasConsent()` is the **CMP** gate (CDP on + personalization consent).
 //     It gates identity resolve, links, segment writes and profile updates.
 //   - `trackCdpConsent` / `getCdpConsent` / `hasCdpConsent` are **publisher** consents
-//     recorded in the CDP. They are gated only on the `enableCdp` flag, never on CMP.
+//     recorded in the CDP. They are gated only on the CDP being on, never on CMP.
+//
+//  "CDP on" is the site's setting, which the SDK reads from the server and keeps on the
+//  device. It is off while the device has no answer. It can turn on in a running session,
+//  never off.
 //
 
 import Foundation
@@ -142,7 +146,7 @@ internal final class CdpManager {
 
     // MARK: - Gating & accessors
 
-    /// The CMP gate: `enableCdp` flag **and** personalization consent (unknown allows).
+    /// The CMP gate: CDP on **and** personalization consent (unknown allows).
     func hasConsent() -> Bool { host.cdpEnabled && host.cdpConsent != false }
 
     func isEnabled() -> Bool { host.cdpEnabled }

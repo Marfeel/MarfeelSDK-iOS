@@ -9,7 +9,9 @@
 //  Superseded names stay as deprecated delegates.
 //
 //  Everything here is inert — no network, `nil` / `false` / empty answers — unless the
-//  SDK was initialized with `enableCdp: true`. Identity calls are additionally gated on
+//  CDP is on. The site's setting decides that: the SDK reads it in the background and keeps
+//  it on the device. The CDP is off while the device has no answer for the site.
+//  Identity calls are additionally gated on
 //  personalization consent (`CompassTracking.setConsent`); the publisher-consent calls
 //  (`trackConsent`, `getConsent`, `hasConsent`) deliberately are **not**.
 //
